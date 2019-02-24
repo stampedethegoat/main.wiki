@@ -1,4 +1,4 @@
-[Skyrocket your Creativity](https://datadog.udemy.com/skyrocket-creativity-get-better-ideas/learn/v4/content)
+## [1. Skyrocket your Creativity](https://datadog.udemy.com/skyrocket-creativity-get-better-ideas/learn/v4/content)
 1. Word Association and List Making
     * Your FIRST idea is usually your WORST idea.
     * Brainstorming Exercise
@@ -38,13 +38,31 @@
     * Write down the things that you want as if they are already happening in the present.
     * Use positive language.
 
-### Creative Sites
-Canva: https://canva.com
+[Canva](https://canva.com)  
+[Stencil](https://getstencil.com/)  
+[Wix](https://wix.com)  
+[Gimp](https://www.gimp.org/downloads/)  
+[Powtoon](https://powtoon.com)  
+ 
+## [2. Happiness Hormones](https://datadog.udemy.com/happinesshormones/learn/v4/content)
 
-Stencil: https://getstencil.com/
+#### Happy Chemicals 
+```
+* Dopamine   - Motivation   - Say Thank You!
+* Oxytocin   - Love         - Be Kind!
+* Serotonin  - Confidence   - Say Thank You! Be Kind! Exercise!
+* Endorphins - Pain Killing - Exercise!
+```
 
-Wix: https://wix.com
+#### Happy Hacks
+1. The Gift of Gratitude
+    * Say thank you. Be thankful for what you have; you'll end up having more. Be grateful to be alive every day.
+2. The Gift of Kindness
+    * Smile more often. Give the gift of your attention to people. Be a good listener.
+3. The Gift of Movement
+4. The Gift of Deep Sleep
+    * A good laugh and a long sleep are the best cures in the doctor's book
 
-Gimp: https://www.gimp.org/downloads/
-
-Powtoon: https://powtoon.com
+#### Summary
+* The state you live in determines your experience of life
+* Love and kindness are never wasted. They always make a difference. They bless the one who receives them and they bless you the giver.
