@@ -1,3 +1,4 @@
+[Skyrocket your Creativity](https://datadog.udemy.com/skyrocket-creativity-get-better-ideas/learn/v4/content)
 1. Word Association and List Making
     * Your FIRST idea is usually your WORST idea.
     * Brainstorming Exercise
