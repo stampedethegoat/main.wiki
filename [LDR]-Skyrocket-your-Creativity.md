@@ -40,8 +40,11 @@
 
 ### Creative Sites
 Canva: https://canva.com
-Stencil: https://getstencil.com/
-Wix: https://wix.com
-Gimp: https://www.gimp.org/downloads/
-Powtoon: https://powtoon.com
 
+Stencil: https://getstencil.com/
+
+Wix: https://wix.com
+
+Gimp: https://www.gimp.org/downloads/
+
+Powtoon: https://powtoon.com
