@@ -8,3 +8,5 @@ TCP (Transmission Control Protocol) -- Connection oriented, provides reliability
 UDP (User Datagram Protocol) -- Connectionless, less overhead, no reliability
 
 Uses Source & Destination Port Information
+
+[Common Protocols](https://cl.ly/c0ebcf4721d1)
