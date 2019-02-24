@@ -1,4 +1,4 @@
-[Persuadability and Open-Mindedness(https://datadog.udemy.com/al-pittampalli-on-persuadable-leadership/learn/v4/content
+## [Persuadability and Open-Mindedness](https://datadog.udemy.com/al-pittampalli-on-persuadable-leadership/learn/v4/content)
 
 * Accuracy
 * Agility
