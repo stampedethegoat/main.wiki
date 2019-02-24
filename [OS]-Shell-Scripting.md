@@ -117,35 +117,6 @@ Note: if you don't want $1..$N to be in $@, simply use the shift command
 $?: "contains the return code of the previously executed command"
 ```
 
-## Tests
-
-```
-[ -OPTION FILE_PATH|STRING ]
-```
-
-#### File Operators
-* `-e` exists
-* `-s` exists && is not empty
-* `-f` exists && is a regular file
-* `-r` readable
-* `-w` writable
-* `-x` executable
-* `-d` a directory
-
-#### String Operators
-* `-z` !string
-* `-n` string
-* `STR1 != STR2`
-* `STR1 == STR2`
-
-#### Arithmetic Operators
-* `"$a" -eq "$b"` === 
-* `"$a" -ne "$b"` !==
-* `"$a" -lt "$b"` <
-* `"$a" -le "$b"` <=
-* `"$a" -gt "$b"` >
-* `"$a" -ge "$b"` >=
-
 ## Accepting User Input (STDIN)
 
 ``` sh
@@ -176,6 +147,43 @@ do
 done
 ```
 
+## Tests
+
+```
+[ -OPTION FILE_PATH|STRING ]
+```
+
+#### File Operators
+* `-e` exists
+* `-s` exists && is not empty
+* `-f` exists && is a regular file
+* `-r` readable
+* `-w` writable
+* `-x` executable
+* `-d` a directory
+
+#### String Operators
+* `-z` !string
+* `-n` string
+* `STR1 != STR2`
+* `STR1 == STR2`
+
+#### Arithmetic Operators
+* `"$a" -eq "$b"` === 
+* `"$a" -ne "$b"` !==
+* `"$a" -lt "$b"` <
+* `"$a" -le "$b"` <=
+* `"$a" -gt "$b"` >
+* `"$a" -ge "$b"` >=
+
+## Shell Script Order and Checklist
+1. #! /bin/bash
+2. Comments / File Headers
+3. Global Variables
+4. Functions (use local variables)
+5. Main Content
+6. Exit with an Exit Status (exit <STATUS> at various exit points)
+
 ## Exit Status / Return Code
 * 0 = success
 * 1 - 255 = error
@@ -186,14 +194,6 @@ done
 ## Ping
 * `-c COUNT` 
 * `-w WAITTIME` 
-
-## Shell Script Order and Checklist
-1. #! /bin/bash
-2. Comments / File Headers
-3. Global Variables
-4. Functions (use local variables)
-5. Main Content
-6. Exit with an Exit Status (exit <STATUS> at various exit points)
 
 ## Wildcards
 * \* - matches 0+ characters `a*.txt` ==> `abcdef.txt`
@@ -247,6 +247,6 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 * Variables: `$BASH_SOURCE`, `$LINENO`, `$FUNCNAME[n]`
 
 
-#### Summary
+## Summary
 * Use shell scripts to automate repetitive work
 * Shell scripts can be shortcuts -- you don't have to remember everything.
