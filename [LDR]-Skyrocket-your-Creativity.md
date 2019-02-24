@@ -1,5 +1,3 @@
-# Skyrocket your Creativity
-
 1. Word Association and List Making
     * Your FIRST idea is usually your WORST idea.
     * Brainstorming Exercise
