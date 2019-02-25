@@ -86,4 +86,3 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 * Kama - The intention to create and sustain harmonious relationships.
 * Moksha - Freedom to be happy, creative, to love.
 
-## [4. The Power of Focus](https://datadog.udemy.com/improve-your-focus/learn/v4/content)
