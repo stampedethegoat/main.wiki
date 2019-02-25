@@ -66,3 +66,24 @@
 #### Summary
 * The state you live in determines your experience of life
 * Love and kindness are never wasted. They always make a difference. They bless the one who receives them and they bless you the giver.
+
+## [3. Basics of Meditation - Deepak Chopra](https://datadog.udemy.com/basics-of-meditation-with-deepak-chopra/learn/v4/content)
+The soul is that part of your consciousness that exists beyond both mind and body.   
+The key to understanding the nature of the soul is to turn your attention within and become the silent witness.   
+The silent witness is awareness itself.   
+It is that part of yourself that is beyond thoughts and feelings of the moment, that never tires and never sleeps.    
+Recognize that this silent witness is always there.    
+You glimpse this part of you when the chatter of your thoughts is silenced by meditation.   
+The simplest way to determine if you are meditating correctly is to ask yourself if you are meditating easily and effortlessly.   
+Your attention should be fluid and relaxed, not rigid or fixed.
+
+#### 3 Things to Achieve Fulfillment in your Life
+* Dharma - Essence of your Individuality 
+    * What are my natural talents?
+    * What do I most enjoy doing?
+* Artha - Material Abundance
+    * You deserve and are capable of creating abundance in ways that enhance your happiness and contribute to the harmony of your community.
+* Kama - The intention to create and sustain harmonious relationships.
+* Moksha - Freedom to be happy, creative, to love.
+
+## [4. The Power of Focus](https://datadog.udemy.com/improve-your-focus/learn/v4/content)
