@@ -15,6 +15,31 @@
 * Computers in a network must use the same procedures/rules for sending and receiving data. We call these **Communication Protocols**
 * Data **must be delivered uncorrupted**. If it is corrupted, it is useless. (There are exceptions)
 * Computers in a network must have an **origin** and **destination** (IP & MAC Address)
+* Computers communicate with each other with **protocols**.
+* Protocols - Rules governing how machines exchange data with one (Phone call, Driving car)
+* Physical Protocols - Medium (Wiring), connections (Port), and signal (Voltage level on wire)
+* Logical Protocols - Software controlling how and when data is transferred to computers
+* Networks depend on many different type of protocols in order to work properly (HTTP, POP3, SMTP, IMAP, FTP).
+
+#### Media Access Control (MAC) Addresses
+* **Physical**
+* OSI 2 (Data Link) | TCP/IP 1 (Network Interface)
+* Ex: `00:21:70:6f:06:f2`
+* Six bytes (48 bits), Usually represented Hexadecimal
+    * First 3 bytes (24 bits) are assigned by the IEEE to the manufacturer (Dell, HP)
+       * Originally Unique Identifier (OUI)
+    * Last 3 bytes (24 bits) are usually assigned sequentially:
+       * Allows for uniqueness; duplications are rare
+* Allows internetwork communication via hubs, switches, routers (Connecting to local devices)
+
+#### Internet Protocol Version 4 (IPv4) Addresses
+* **Logical**
+* OSI 3 (Network) | TCP/IP 2 (Internet)
+* Ex: 192.168.1.131 (Dotted Decimal Format)
+* Allows network-to-network communication via routers (Check your Gmail account)
+
+#### Internet Protocol (IP) vs Media Access Control (MAC)
+![IP vs MAC](https://cl.ly/322459eede2f/Image%202019-02-25%20at%2012.54.12%20PM.png)
 
 #### Why Build a Network?
 * Faster, more efficient modes of communication.
@@ -192,39 +217,8 @@
         * The standard for delivering audio/video on the internet. (On the call on Skype)
 </details>
 
-<details>
-  <summary>How Networks Work</summary>
-  
-## How Computer Networks Work
 
-#### Network Protocols
-* Computers communicate with each other with **protocols**.
-* Protocols - Rules governing how machines exchange data with one (Phone call, Driving car)
-* Physical Protocols - Medium (Wiring), connections (Port), and signal (Voltage level on wire)
-* Logical Protocols - Software controlling how and when data is transferred to computers
-* Networks depend on many different type of protocols in order to work properly (HTTP, POP3, SMTP, IMAP, FTP).
-
-#### Media Access Control (MAC) Addresses
-* **Physical**
-* OSI 2 (Data Link) | TCP/IP 1 (Network Interface)
-* Ex: `00:21:70:6f:06:f2`
-* Six bytes (48 bits), Usually represented Hexadecimal
-    * First 3 bytes (24 bits) are assigned by the IEEE to the manufacturer (Dell, HP)
-       * Originally Unique Identifier (OUI)
-    * Last 3 bytes (24 bits) are usually assigned sequentially:
-       * Allows for uniqueness; duplications are rare
-* Allows internetwork communication via hubs, switches, routers (Connecting to local devices)
-
-#### Internet Protocol Version 4 (IPv4) Addresses
-* **Logical**
-* OSI 3 (Network) | TCP/IP 2 (Internet)
-* Ex: 192.168.1.131 (Dotted Decimal Format)
-* Allows network-to-network communication via routers (Check your Gmail account)
-
-#### Internet Protocol (IP) vs Media Access Control (MAC)
-![IP vs MAC](https://cl.ly/322459eede2f/Image%202019-02-25%20at%2012.54.12%20PM.png)
-
-</details>
+***
 
 <details>
   <summary>Network Topologies</summary>
@@ -472,6 +466,17 @@
 * Network Address + Host Address = IP Address
 * Class A (128:16m), B (16k:65k), C(2m:254) of IPv4
 ![identifying-classes](https://cl.ly/9d261619e6a3/Image%202019-02-25%20at%206.48.29%20PM.png)
+
+</details>
+<details>
+  <summary>Subnetting</summary>
+
+## Subnetting 
+* Subnet === smaller networks
+* Subnet - Process of breaking up class A, B & C networks into smaller, more manageable networks.
+* We borrow host bits to create more sub-networks for class A, B, or C network.
+* When you borrow host bits, you increase the amount of sub-networks
+* Sharding is to Databases as Subnetting is to Networks
 
 </details>
 
