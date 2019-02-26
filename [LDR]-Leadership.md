@@ -44,6 +44,92 @@ Nobody is perfect. Have a commitment to constant never ending self-correction. L
 * Now -> Why do we need to do something now. 
 </details>
 
+<details>
+  <summary>Public Speaking</summary>  
+
+## The Key Elements of Power Public Speaking
+
+#### What all Great Talks have in Common
+* Successfully transfer an idea from the speaker's mind to the audience
+* It's not about you, it's about them
+* A journey of discovery
+    * Start where the audience is (use their assumptions)
+    * Each step of the way should be beneficial/exciting
+
+#### 4 Types of Talks to Avoid
+* The Sales Pitch (Support me, me, me!)
+* The Ramble (Coming under-prepared, prepare beforehand)
+* Org Bore (Story, Exploring, Learning)
+* Inspiration Performance (Inspiration should not be aimed for, instead have substance, communicate an idea that matters)
+
+#### How to Structure a Successful Talk
+* Be disciplined (Cut out everything that doesn't relate to that one idea)
+* What is the key thing that I am trying to say here? 
+* Through Line - Chord that runs through the presentation (does the topics relate to the through line?)
+
+## 5 Tools for Successful Talk
+
+#### The Tool of Connection
+* Connection
+    * Kind of have to ask their permission (build a human connection with them)
+    * Share a vulnerability, be humorous!
+    * Make eye contact, smile, build trust
+    * Be authentic, come off as a human being
+* Narration (Storytelling)
+    * Story connects humans
+* Explanation
+    * Construct an idea piece by piece, one by one, and connect them
+    * Find metaphor that illuminates your idea together
+    * Use examples after the metaphors
+    * Use curiosity, knowledge cannot be pushed, it has to be poured in.
+* Persuasion
+    * Demolition of an idea
+    * Begin by making it implausible first
+    * After the demolition, then reveal the benefits of your idea with examples and evidence
+    * By contrasting the extreme, you can hit your point home much more effectively
+* Revelation
+    * Showcasing your idea (visuals, experiments)
+
+## Banish your Fears of Public Speaking & Successfully Rehearse
+
+#### Overcome your Fear of Public Speaking
+* Fear is almost there, but it's almost always there for a reason.
+* Preparation is the antidote of fear.
+* It's that "conversational tone" that you want to have, the majority of nervousness can be lowered once we achieve this.
+* 2 Things to Eliminate Nervousness
+    * Have your script in the back and make an excuse to drink water
+    * Simply be honest with the audience (people respond to authenticity and honesty)
+
+#### How Monica Lewinsky Overcame her Fear of Speaking
+* Prepared for her talk carefully
+* "Now this matters"
+* Establishing a connection in the beginning of the talk is KEY. Humor is great.
+
+#### How to Rehearse your Talk
+* Talks need rehearsal. Musicians rehearse, actors rehearse.
+* Rehearse more than just knowing it. Then you will know it.
+* Speak the talk in double speed. That's when you know it. 
+* Use bullet points could be effective.
+* Rehearsal is the key.
+
+#### How to use Visuals with your Talk
+* Slides are there to show things visually, not words.
+* Show things, spectacular things, one slide per idea.
+* Only use slides if you need to show something.
+
+#### Start your Talk so that People Pay Attention
+* Begin strong, End Strong
+* Own their attention from the start.
+* Quickly make a point that is funny or intriguing. 
+* Tease, don't reveal. That's the key.
+
+#### End your Talk Powerfully
+* Have a plan, End Powerfully.
+* Know how you're going to end.
+* Commit to know the intro and the ending.
+
+</details>
+
 ## Other
 
 <details>
@@ -99,6 +185,7 @@ Nobody is perfect. Have a commitment to constant never ending self-correction. L
 
 <details>
   <summary>Happiness Hormones</summary>  
+
 ## [Happiness Hormones](https://datadog.udemy.com/happinesshormones/learn/v4/content)
 
 #### Happy Chemicals 
@@ -142,3 +229,156 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 * Moksha - Freedom to be happy, creative, to love.
 
 </details>
+
+<details>
+  <summary>Neuroscience Reframing</summary>  
+
+##  Amygdala and Emotion Regulation
+
+![4-layers-of-learning](https://cl.ly/24eb917cba87/Image%202019-02-25%20at%209.54.03%20PM.png)
+
+#### Amygdala Intro
+* Kick-starts the threat response
+* Reacts to physical dangers and symbolic ones
+* Can flood the thinking brain (reacts within 80ms)
+![amygdala](https://cl.ly/5ad743aea559/Image%202019-02-25%20at%209.56.47%20PM.png)
+![amygdala-2](https://cl.ly/9da5b6eb6cfc/Image%202019-02-25%20at%209.57.12%20PM.png)
+
+#### Triggers of the Amygdala
+* Status
+    * Human beings are hypersensitive to status
+* Micromessages (small subtle nonverbal messages, can strengthen/weaken people in social interactions)
+    * Amygdala is a World Champion in picking up micromessages
+    * We each send out 2000 - 4000 micromessages per day
+* Goals too big
+    * When goals are too big and overwhelming
+    * Large goal --> Fear --> Access to Cortex Restricted --> Failure
+    * Small goal --> Fear bypassed --> Cortex engaged --> Success
+
+#### Neuron Sayings
+* Neurons that fire together, wire together.
+* Neurons that are out of sync, fail to link.
+* Neurons that fire apart, wire apart.
+
+#### Amygdala Activation
+* Can profoundly reduce performance
+* "Steals" the blood and energy needed for conscious processing
+* Make the brain "go automatic"
+
+#### Hippocampus & Amygdala Inverse Relationship
+* Amygdala has an inverse proportional relationship between amygdala and the hippocampus
+* Hippocampus grows through exercise, healthy diet, beauty sleep, & meditation
+
+## What Happens in the brain when you Reframe?
+
+#### Anger
+* Expression
+    * Strengthens connections between experience and emotion
+    * "Neurons that fire together, wire together"
+    * Paves the way for an **amygdala hijack**
+    * Leaves (lasting) memories in others
+* Suppression
+    * Amygdala activity increases
+    * Memory goes down
+    * Fails to diminish what prompted to suppress
+    * Blood pressures (in others) go up
+* We can change the way we feel by changing the way we think
+
+## Benefit Finding
+
+* Benefit Finding means to
+     * Identify benefits of events that have happened and
+     * Spot potential benefits of events that are about to happen or may happen
+* Seeing the positive in the negative (Finding the benefits)
+
+## Robinson Crusoe Reframing
+
+* Negative, BUT Positive
+* Changing our attention literally changes the brain
+* Complement the Negatives with a Positive
+* Knowing the Robinson Crusoe method helps you identify and thus reach to framings that build resourcefulness. It will help you create useful paths in the forest, thus gently helps move your way.
+![robinson-crusoe](https://cl.ly/563cb9be022c/Image%202019-02-25%20at%2010.16.20%20PM.png)
+
+## Question your Assumptions
+* If you really want to grow pondering the content of an experience or the process as such, you won't do the trick. Only when you question your assumptions you believe your values your frame and reflect upon those premises and filters, you pave the way for so called **transformative learning.**
+* Content reflection, Process reflection, Premise Reflection
+
+#### Confirmation Bias
+* We filter information in a way that supports the beliefs and ideas we already have
+* Self fulfilling prophecies (limited expectations bring limited results, high expectations lead to exceptional results)
+* We cannot see and understand what we do know.
+* We interpret our experiences by the categories we are familiar with and most of what we perceive is variations of what themes are really alive in us.
+
+## 3 Perceptual Positions
+* Self - point of view from me.
+* Other 
+    * I want to understand the world from your point of view
+    * I want to know what you know in the way that you know it.
+    * I want to understand the meaning of your experience to walk in your shoes to feel things as you feel them.
+* Observer (Metta position)
+    * Offers a way to dissociate from the entire event/conversation
+    * Allows you to gain some sense of distance to observe, to witness, to feel neutral, and to appreciate both self and other
+    * You are not emotionally engaged in the situation
+* When it can be done successfully in such a sensitive area, it can be done in all areas!
+ 
+</details>
+
+<details>
+  <summary>Instant Negotiating Skills</summary>
+
+#### Bargaining
+* Distributing Bargaining - "Divide the Pie" negotiation scenarios.
+* Integrative Bargaining - A shift that should benefit both parties.
+* Agreement Space - The universe of possible deals that could be made between parties involved in some negotiation.
+* Optimal Agreement - When there are no additional trade-offs that would increase both parties' satisfaction with the deal.
+* Be open about your issues, your preferences, your interests
+* Simultaneously, creating and claiming value at the negotiation table
+
+#### 3 Key Concepts (BATNA, Issues, and Interests)
+
+* Best Alternative to a Negotiated Agreement (BATNA) - The most advantageous alternative course of action a party can take if negotiations fail and an agreement cannot be reached
+* Issue - A matter that is in dispute between 2 or more parties
+* Interests - A state of curiosity or concern about or attention to something
+
+#### How to create an Advantage through Preparation
+* Knowing your BATNA will help you know when you're in and out of the "deal zone"
+* Prior to negotiations, identify the key issues and classify them into those that are yours, theirs, and shared.
+* Break their issues into parts and identify which parts are relatively "inexpensive" vs "expensive" to you.
+* As negotiations get increasingly complex and important, use a worksheet to prepare more comprehensively.
+
+#### Claiming Value while Giving Value
+* Reciprocity - The practice of exchanging things with others for mutual benefit
+* Talk about Interests rather than Issues
+* Frame negotiations as opportunities to solve problems and co-create through discussions and conversations, not haggling sessions.
+
+#### Labeling
+* Be open about the cost of making a concession
+* Identify the benefits that the concession would make to the other side
+* Legitimize why you held your previous positions
+
+#### Concessions
+* It's better to break up the things that you want in little pieces
+* Step by step
+
+#### Communication
+* Find the authority behind the deal. Work as closely with the "dealmaker" as you can.
+* Any time you share information about your position, get strategically valuable information from them in return.
+* Trust, but verify. If you're discussing one of their positions, look into their data and interpretation method for gaps in their logic.
+* Try to generate multiple advantageous options whenever possible -- both during negotiations and in the offer stage.
+
+#### Intangible Outcomes
+* How do the feel about the outcome?
+* Does the deal allow them to "save face"?
+* Did the think the process was fair?
+* Did they build sustainable relationships?
+
+#### Rule of Thumb
+* People often evaluate the quality of a deal on its "intangible", not tangible deal outcomes
+* A good rule of thumb in negotiations is "be hard on the problem and soft on the people"
+* Visualize how a good deal could happen and remember all the stakeholders you're representing.
+
+
+</details>
+
+  
+
