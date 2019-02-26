@@ -522,5 +522,59 @@ Your attention should be fluid and relaxed, not rigid or fixed.
     * Be patient and don't get too frustrated
     * Focus on solving the problem
     * Keep in mind that this is a process
+</details>
+
+<details>
+<summary>The Leader Within</summary>
+
+## Leadership in Today's Business World
+* Bearing - determines how you are seen by those you would influence
+* Courage - Moral and Physical
+* Decisiveness - Don't confuse with Inflexibility
+* Dependability - Those being led need leaders who are genuinely concerned for the welfare of those they are leading. They need role models
+* Endurance & Patience
+* Enthusiasm - More than Attitude
+* Initiative and Integrity
+* Judgment - Leaders exercise Sound Judgment
+* Sense of Justice - Set, articulate, model and hold everyone to the same measure
+* Knowledge - Know your Business
+* Loyalty - Must be given to you be the people you lead
+* Tact and Unselfishness
+
+## The Meaning of Leadership
+* Only "you" can define what leadership means in your life
+* Don't allow others to dictate your morals, values, and personal style
+* Organizational Leadership Involves
+    * Establishing a clear vision
+    * Sharing that vision with others so that they will follow willingly
+    * Providing the information, knowledge and methods to realize that vision
+    * Coordinating and balancing the conflicting interests of all members and stakeholders
+* A leader steps up in times of crisis and is able to think and act creatively in difficult situations.
+
+## Finding the Leader Within
+* Do you have a passion for a goal
+* A desire to put others in front of yourself
+* An attitude of team
+* A desire and ability to take action even in the face of adversity
+* Allowing others to define you will results in the inability to identify your true role in leadership
+* Be true to your Morals and Values
+* Passion, desire, attitude of team, ability to take action
+* Be the kind of leader that you would follow
+
+## Impact on Leadership Styles
+* A leader is more than a CEO, president, professional athlete
+* Leader influences others in a positive manner and makes a difference in the world and in their own lives
+* Best leaders learn from their failures
+    * Failure does not dictate ability to be a leader
+    * Don't let others define you
+
+## Building your Leadership Profile
+* What is your passion?
+* What are your personal goals and objectives?
+* Is stature/job title what you are reaching for?
+* Do you wish to "make a difference"?
+* Do you have the personal passion, will, desire to pursue any type of leadership role?
+* Think out of the box
+* Decide what Leadership means to you
 
 </details>
