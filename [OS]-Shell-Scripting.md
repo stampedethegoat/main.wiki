@@ -1,3 +1,6 @@
+<details>
+  <summary>Variables</summary>
+
 ## Variable Usage
 
 ``` sh
@@ -14,7 +17,12 @@ echo {$ABC}456
 * Only functions can have local variables
 * Best practice to keep variables local in functions
 
-## If Statement
+</details>
+
+<details>
+  <summary>If/Case Statements</summary>
+
+## If Statements
 
 ``` sh
 if [ condition ]; then
@@ -41,6 +49,50 @@ case "$A" in
     ;;
 esac
 ```
+</details>
+
+
+<details>
+  <summary>Functions</summary>
+
+## Functions
+
+``` sh
+#! /bin/bash
+hello() {
+  for NAME in $@
+  do
+    echo "Hello $NAME"
+  done
+  goodbye
+}
+
+goodbye() {
+  echo "goodbye now!"
+}
+
+hello Jason Dan Ryan
+```
+
+## Parameters
+
+``` sh
+script.sh param1 param2 param3
+
+$0: "script.sh"
+$1: "param1"
+$2: "param2"
+$3: "param3"
+
+$@: "iterable from $1-$9 that you can perform a for loop over
+Note: if you don't want $1..$N to be in $@, simply use the shift command
+
+$?: "contains the return code of the previously executed command"
+```
+</details>
+
+<details>
+  <summary>Loops</summary>
 
 ## For Loop
 
@@ -81,41 +133,10 @@ do
   esac
 done
 ```
+</details>
 
-## Functions
-
-``` sh
-#! /bin/bash
-hello() {
-  for NAME in $@
-  do
-    echo "Hello $NAME"
-  done
-  goodbye
-}
-
-goodbye() {
-  echo "goodbye now!"
-}
-
-hello Jason Dan Ryan
-```
-
-## Parameters
-
-``` sh
-script.sh param1 param2 param3
-
-$0: "script.sh"
-$1: "param1"
-$2: "param2"
-$3: "param3"
-
-$@: "iterable from $1-$9 that you can perform a for loop over
-Note: if you don't want $1..$N to be in $@, simply use the shift command
-
-$?: "contains the return code of the previously executed command"
-```
+<details>
+  <summary>Accepting User Input</summary>
 
 ## Accepting User Input (STDIN)
 
@@ -146,6 +167,10 @@ do
   echo "abc: ${LINE}
 done
 ```
+</details>
+
+<details>
+  <summary>Test Operators & Status Codes</summary>
 
 ## Tests
 
@@ -176,14 +201,6 @@ done
 * `"$a" -gt "$b"` >
 * `"$a" -ge "$b"` >=
 
-## Shell Script Order and Checklist
-1. #! /bin/bash
-2. Comments / File Headers
-3. Global Variables
-4. Functions (use local variables)
-5. Main Content
-6. Exit with an Exit Status (exit <STATUS> at various exit points)
-
 ## Exit Status / Return Code
 * 0 = success
 * 1 - 255 = error
@@ -191,9 +208,10 @@ done
 * A && B -- execute B only if A is TRUE
 * A || B -- execute B only if A is not TRUE
 
-## Ping
-* `-c COUNT` 
-* `-w WAITTIME` 
+</details>
+
+<details>
+  <summary>Wildcards</summary>
 
 ## Wildcards
 * \* - matches 0+ characters `a*.txt` ==> `abcdef.txt`
@@ -211,6 +229,10 @@ done
 * [[:alnum:]] - a-z A-Z 0-9 
 * [[:space:]] - \n \t \s
 ```
+</details>
+
+<details>
+  <summary>Logging & Debugging</summary>
 
 ## Logging
 * Logs are the who, what, when, where, and why.
@@ -245,8 +267,25 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 * Controls what is displayed before a line when using the `-x` option
 * The default value is `+`
 * Variables: `$BASH_SOURCE`, `$LINENO`, `$FUNCNAME[n]`
+</details>
 
+<details>
+  <summary>Other</summary>
+
+## Ping
+* `-c COUNT` 
+* `-w WAITTIME` 
+
+## Shell Script Order and Checklist
+1. #! /bin/bash
+2. Comments / File Headers
+3. Global Variables
+4. Functions (use local variables)
+5. Main Content
+6. Exit with an Exit Status (exit <STATUS> at various exit points)
 
 ## Summary
 * Use shell scripts to automate repetitive work
 * Shell scripts can be shortcuts -- you don't have to remember everything.
+
+</details>
