@@ -1,3 +1,9 @@
+<!-- 
+</details>
+<details>
+<summary></summary>
+-->
+
 ## Acumen+ Series
 <details>
   <summary>Persuadability and Open-Mindedness</summary>
@@ -377,8 +383,144 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 * A good rule of thumb in negotiations is "be hard on the problem and soft on the people"
 * Visualize how a good deal could happen and remember all the stakeholders you're representing.
 
+</details>
+
+<details>
+  <summary>Strategic Thinking</summary>
+  
+#### Master Strategic Thinking Skills
+![master-strategic-thinking-skills](https://cl.ly/08ed03b2b0ab/Image%202019-02-26%20at%208.34.59%20AM.png)
+
+#### Make sure you are Solving the Right Problem
+* Assessment
+* Diagnosis
+* Planning
+* Implementation
+* Evaluation
+
+#### Summary
+* Open minded
+    * The actual problem you may have may be different to the problem you think you have
+    * Your beliefs on anything and everything could be wrong
+    * What you think is causing the problem may not actually be what is causing the problem
+* Inquisitive
+    * Things that seem odd or stand out
+    * Any patterns
+    * Anything that is there that maybe shouldn't be or is missing
+* Ask the Right Questions
+    * What is actually happening?  
+    * How is it actually doing it?
+    * How effectively is it performing its purpose?
+    * What could I do to test that assumption?
+* Slow Down
+    * Speech is naturally a slower process than thought 
+    * Slowing down can be difficult to do but can make a big difference
+* Don't panic and don't be lazy
+
+#### How to get out of your own way and solve problems
+* Creativity, Innovation and Problem Solving
+    * Being creative requires persistence and having a lot of ideas
+* Barriers to solving Problems and Creativity
+    * Functional fixedness - The tendency to view objects as functioning only in their usual or customary way
+    * Mental sets - The tendency to persist in solving a problem with solutions that have worked in the past
+    * Selective Exposure - The tendency to associate people who are similar to you
+    * Normative Influence - The desire to be accepted by the group
+* Strategies to gain Insight into Solving Problems
+    * Reframe the problem
+    * Observe and Identify problems
+    * Observe the users of the technologies
+
+#### Policy Process
+* Define and Understand the Problem
+    * How do know it's a problem?  
+    * Literature - how do exports frame this problem?
+    * Data - how is it being measured?
+* Determine Alternatives
+* Select the Criteria (Cost Analysis)
+* Project the Outcomes
+* Confront the Tradeoffs
+* Decide & Write your Report
 
 </details>
 
-  
+<details>
+<summary>Delegation for Managers</summary>
 
+#### Quick Overview
+![quick-overview](https://cl.ly/71eeae7a1068/Image%202019-02-26%20at%209.09.23%20AM.png)
+
+## Before Delegation
+#### Determine what to delegate
+* Know what you want
+    * Be prepared and know exactly what you want before you delegate it
+* Start with Small Tasks
+    * Delegate smaller tasks first that help you and your employee build trust over time
+    * Consider starting with non-critical tasks first 
+* Avoid delegating Sensitive Tasks
+
+#### Determine who to delegate
+* Know your Team's Capabilities
+    * Look for the right "role-person" fit
+    * big-picture --> creative tasks
+    * detail-oriented --> financial tasks
+* Look for Leaders
+
+## During Delegation
+#### Explain the Task Clearly
+* Set up a Short Meeting
+    * Schedule a quick meeting to go over the task verbally
+    * This gives them the chance to absorb the task better and discuss it with you
+* Be direct and Go Slow
+    * Explain the task by being 100% clear and direct
+    * Show a demonstration/sample of what you're looking for
+* Verify Understanding
+    * Confirm that your employee fully understands the task
+
+#### Describe Goals, not Actions
+* Avoid being Prescriptive
+    * Focus on the "What" not the "How" 
+    * Let your team members "own" the task
+* Confirm Commitment to Results
+    * Your success means <end_goal>. This assignment will <benefits>.
+* Set expectations about Process
+    * Task delegation is a learning process for both
+    * Set expectations about the process upfront that you'll give them feedback
+
+#### Give a clear timeline
+* Be Specific on Deadlines
+    * A task that doesn't have a deadline will never get done
+    * You can also set a soft deadline if needed
+* Schedule Checkpoints
+    * To check in with your subordinate and ensure how things are going
+
+#### Describe the Authority Level
+* Set Clear Limits
+* Define a Guidance Process
+    * Err on the side of caution and have them ask you first
+    * Think through potential options, come up with recommendations, explain why you chose the recommendation
+
+#### Put it in Writing
+* Don't rely on Verbal Requests
+    * Always follow up in writing
+    * Don't rely on verbal task assignment because people naturally forget details
+    * On paper, your subordinate gets reference points to go back to and review
+* Use a Template
+    * Save time and be consistent with future task assignments
+    * Serves as a checklist
+
+## After Delegation
+#### Check In
+* Do not Disappear
+    * Check in with your employee, especially in the early stages
+* Avoid micromanaging
+
+#### Give Meaningful Feedback
+* Share 2 types of feedback
+    * What went well - positive feedback
+    * What can be Improved - areas of potential development
+* Allow for Mistakes
+    * Be patient and don't get too frustrated
+    * Focus on solving the problem
+    * Keep in mind that this is a process
+
+</details>
