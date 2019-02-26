@@ -1,7 +1,7 @@
 <details>
   <summary>Overview</summary>
   
-## 1. Overview and Benefits of Computer Networks 
+## Overview and Benefits of Computer Networks 
 
 #### What is a network?
 * A network is nothing more than "2 connected computers sharing resources with one another"
@@ -34,9 +34,168 @@
 </details>
 
 <details>
+  <summary>OSI Model (Open Systems Interconnection)</summary>
+
+## Open Systems Interconnection (OSI) Model Overview
+
+#### Reviewing the OSI Model
+* A Conceptual Framework showing us how data moves through networks
+* It is not implemented in the real world, rather **TCP/IP** is.
+* Breaks down complex task of network communications into 7 layers
+    * Upper (Host) Layers
+         * Handled by host computer and performs application functions (data formatting, encryption, connection management)
+    * Lower (Media) Layers
+         * Provide **network-specific** functions (routing, addressing, flow control)
+![OSI Model](https://cl.ly/079e4ddbf926/Image%202019-02-25%20at%204.23.53%20PM.png)
+
+#### OSI Communication
+![OSI Communication](https://cl.ly/e6f3eeec898e/Image%202019-02-25%20at%2012.37.58%20PM.png)
+
+#### OSI Model Benefits
+* Reduces Complexity - Breaks network communication into smaller parts
+* Standardizes Interfaces
+* Facilitates Modular Engineering - Allows network hardware & software to communicate with one another
+* Ensures Interoperable Technology - Prevents changes in 1 layer from affecting other layers
+
+#### Data Encapsulation & Decapsulation
+* Occur when data moves down and up the OSI model
+* **Encapsulation**
+    * Occurs when we send data from a computer
+    * Add chunks of information to network data (IP, MAC)
+* **Decapsulation**
+    * Occurs when we receive data at a computer
+    * Remove chunks of information from network data
+![encapsulation-decapsulation](https://cl.ly/2ec06c924860/Image%202019-02-25%20at%204.38.13%20PM.png)
+
+#### Summary
+* OSI 1 deals with the physical cables and network adapters
+* OSI 2 deals with **frames** and talks via MAC Addresses
+* OSI 3 deals with **packets** and talks via IP Addresses
+* OSI 4 deals with **segments** and talks via TCP/UDP Protocols
+* OSI 5 - 7 deals with the Data that we receive from the internet
+
+#### OSI 1 - Physical Layer (Media, Signal & Binary Transmission)
+* Physics of the Network
+     * Communicates in bits (1/0)
+     * Signaling, cabling, connectors (no protocols)
+* Typical Issues: 
+     * Cabling issues, swapping physical adapter cards
+
+#### OSI 2 - Data Link Layer (Physical Addresses [MAC])
+* The "Switch" Layer
+* Provides physical transmission of the data
+* Ensures that messages are delivered to the proper device on a LAN using hardware addresses (MAC)
+* Translates messages from OSI 3 to OSI 1
+
+#### OSI 3 - Network Layer (Path Determination & IP Address Finding)
+* The "Routing" Layer
+* Provides addressing and routing services
+* Places 2 addresses in the packet: Source & Destination Adddresses
+* Internet Protocol (IP) - Primary network protocol used on the internet (IPv4, IPv6)
+
+#### OSI 4 - Transport Layer (End-to-End Connections & Reliability)
+* "Post Office" layer (TCP [Transmission Control Protocol], UDP [User Datagram Protocol])
+* Ensures that data arrives safely at its destination
+* **Segments** and reassembles data into a data stream
+
+#### OSI 5 - Session Layer (Interhost Communication)
+* Responsible for setting up, managing, and tearing down sessions between OSI 6
+* Coordinates communication between systems (Start, Stop, Restart)
+
+#### OSI 6 - Presentation Layer (Data Representation & Encryption)
+* Ensures that data transferred from one system's OSI 7 can be read by the OSI 7 on another computer.
+* Character encoding; acts as the translator and formatter (English, Chinese characters, etc)
+* Application Encryption (HTML Converted to ASCII Format)
+
+#### OSI 7 - Application Layer (Network Process to Application)
+* Where users communicate to the computer 
+* The interface between apps and the network
+* Apps don't reside in OSI 7, but instead interfaces with OSI 7 Protocols (Chrome interfaces with the HTTP Protocol)
+* Ex: Google Chrome, Gmail, Outlook
+</details>
+
+<details>
+  <summary>TCP/IP (Transmission Control Protocol / Internet Protocol)</summary>
+
+## TCP/IP
+
+#### TCP/IP Model
+* TCP/IP Suite is the most common used protocol suite in networking.
+* The protocol suite in which the internet was built.
+* The standard for computer networking
+![TCP/IP Model](https://cl.ly/a22c9148b4b0/Image%202019-02-25%20at%204.53.05%20PM.png)
+
+#### Network Layer Protocols
+* ARP - Address Resolution Protocol
+    * Resolves IP Addresses to MAC Address
+    * Finds the hardware address of a host from a known IP Address
+    * Without ARP, nothing can communicate across the network
+![ARP](https://cl.ly/9bba16e9a99f/Image%202019-02-25%20at%204.57.10%20PM.png)
+* IPv4 - Internet Protocol Version 4
+    * Primary internet protocol
+    * Addresses and transports data from one network node to another
+    * "The Moving Truck of the Internet" - moves data computer A - internet - computer B
+    * 32bit - ~4.2billion addresses (ex: 192.168.1.1)
+* IPv6 - Internet Protocol Version 7
+    * Next generation of Internet Protocol
+    * 128 bit - 340TTT addresses
+* ICMP - Internet Control Message Protocol
+    * PING command - Sends management messages between systems
+    * provides error checking and reporting functionality (Tool for troubleshooting networks)
+
+#### Transport Layer Protocols
+* Transmission Control Protocol (TCP)
+    * Connection-oriented: 3 way handshake (syn -> syn/ack -> ack)
+    * Reliable delivery (assures by error-checking/data sequencing)
+* User Datagram Protocol (UDP)
+    * Connectionless (syn -> syn -> syn)
+    * Unreliable delivery (used for streaming real-time data (VoIP, video, audio))
+* TCP vs UDP
+    * TCP packets are much larger than UDP packets
+    * If you want reliability : use TCP
+    * If you want speed : use UDP
+
+#### Application Layer Protocols
+* Management 
+    * DNS - Domain Name Services (Converts domain name to IP Address)
+    * NTP - Network Time Protocol (Automatically synchronized clocks on network devices)
+    * SNMP - Simple Network Management Protocol (Collects network information for management and maintenance)
+* Remote Authentication
+    * Telnet - Telecommunication Network (TCP)
+         * Provides a virtual terminal protocol logging into and managing devices remotely (not used)
+    * SSH - Secure Shell (TCP)
+         * Looks and acts like Telnet, but is encrypted (mostly used)
+* File Transfer
+    * FTP - File Transfer Protocol (TCP)
+        * Transfers files between systems
+        * Auth with username and password
+    * TFTP - Trivial File Transfer Protocol (UDP)
+        * Very simple, can send and receive files, no authentication
+* Mail Application
+    * SMTP - Simple Mail Transfer Protocols (TCP) 
+         * Used for **sending** email, transferring between mail servers
+    * POP3 - Post Office Protocol v3 (TCP)
+         * Used for **receiving** email, designed for intermittent connectivity
+    * IMAP4 - Internet Message Access Protocol v4 (TCP)
+         * Allows users to access email on servers & either read or download the email to the client machine
+* Browser
+    * HTTP - Hypertext Transfer Protocol (TCP)
+        * Provides for browsing services for WWW
+    * HTTPS - Hypertext Transfer Protocol Secure (TCP)
+        * Provides for access to resources on WWW, encrypts via TLS/SSL
+    * TLS/SSL - Transport Layer Security / Secure Socket Layer (TCP)
+        * Cryptographic protocols for enabling secure online data transfer activities (TLS has replaced SSL)
+* Voice over IP (VoIP)
+    * SIP - Session Initiation Protocol (TCP)
+        * Sets up voice and video calls over the internet (Connect to Skype)
+    * RTP - Real-Time Transport Protocol (UDP)
+        * The standard for delivering audio/video on the internet. (On the call on Skype)
+</details>
+
+<details>
   <summary>How Networks Work</summary>
   
-## 2. How Computer Networks Work
+## How Computer Networks Work
 
 #### Network Protocols
 * Computers communicate with each other with **protocols**.
@@ -70,7 +229,7 @@
 <details>
   <summary>Network Topologies</summary>
 
-## 3. Network Topologies 
+## Network Topologies 
 * Topology - The way in which constituent parts are interrelated or arranged
 ![WAN](https://cl.ly/87ef0cc51b38/Image%202019-02-25%20at%201.04.45%20PM.png)
 
@@ -161,7 +320,7 @@
 <details>
   <summary>Network Devices</summary>
 
-## 4. Network Devices
+## Network Devices
 
 #### Network Interface Card (NIC)
 * Network Adapter installed on your Computer
@@ -225,7 +384,7 @@
 <details>
   <summary>Network Cabling</summary>
 
-## 5. Network Cabling
+## Network Cabling
 
 #### Importance of Network Cabling
 * If your cable doesn't work, then your network won't either
@@ -276,123 +435,50 @@
 </details>
 
 <details>
-  <summary>OSI Model (Open Systems Interconnection)</summary>
+  <summary>Network Ports</summary>
 
-## 6. Open Systems Interconnection (OSI) Model Overview
+## Computer Networking Ports
 
-#### Reviewing the OSI Model
-* A Conceptual Framework showing us how data moves through networks
-* It is not implemented in the real world, rather **TCP/IP** is.
-* Breaks down complex task of network communications into 7 layers
-    * Upper (Host) Layers
-         * Handled by host computer and performs application functions (data formatting, encryption, connection management)
-    * Lower (Media) Layers
-         * Provide **network-specific** functions (routing, addressing, flow control)
-![OSI Model](https://cl.ly/079e4ddbf926/Image%202019-02-25%20at%204.23.53%20PM.png)
+#### Why we need ports
+* Network Application Multitasking
+* Ports allow you to associate packets with TCP/IP protocols
+* Network services are assigned a port number (DNS, HTTP, SMTP, FTP, POP3, TELNET, etc)
+* A computer has 1 IP and MAC address, it needs ports to differentiate network protocols and services
+* Firewalls filter network traffic by port numbers
+* TCP/IP has 65,536 ports available
+![well-known-ports](https://cl.ly/e12f6ebeb5f1/Image%202019-02-25%20at%206.38.22%20PM.png)
 
-#### OSI Communication
-![OSI Communication](https://cl.ly/e6f3eeec898e/Image%202019-02-25%20at%2012.37.58%20PM.png)
-
-#### OSI Model Benefits
-* Reduces Complexity - Breaks network communication into smaller parts
-* Standardizes Interfaces
-* Facilitates Modular Engineering - Allows network hardware & software to communicate with one another
-* Ensures Interoperable Technology - Prevents changes in 1 layer from affecting other layers
-
-#### Data Encapsulation & Decapsulation
-* Occur when data moves down and up the OSI model
-* **Encapsulation**
-    * Occurs when we send data from a computer
-    * Add chunks of information to network data (IP, MAC)
-* **Decapsulation**
-    * Occurs when we receive data at a computer
-    * Remove chunks of information from network data
-![encapsulation-decapsulation](https://cl.ly/2ec06c924860/Image%202019-02-25%20at%204.38.13%20PM.png)
-
-#### Summary
-* OSI 1 deals with the physical cables and network adapters
-* OSI 2 deals with **frames** and talks via MAC Addresses
-* OSI 3 deals with **packets** and talks via IP Addresses
-* OSI 4 deals with **segments** and talks via TCP/UDP Protocols
-* OSI 5 - 7 deals with the Data that we receive from the internet
-
-#### OSI 1 - Physical Layer (Media, Signal & Binary Transmission)
-* Physics of the Network
-     * Communicates in bits (1/0)
-     * Signaling, cabling, connectors (no protocols)
-* Typical Issues: 
-     * Cabling issues, swapping physical adapter cards
-
-#### OSI 2 - Data Link Layer (Physical Addresses [MAC])
-* The "Switch" Layer
-* Provides physical transmission of the data
-* Ensures that messages are delivered to the proper device on a LAN using hardware addresses (MAC)
-* Translates messages from OSI 3 to OSI 1
-
-#### OSI 3 - Network Layer (Path Determination & IP Address Finding)
-* The "Routing" Layer
-* Provides addressing and routing services
-* Places 2 addresses in the packet: Source & Destination Adddresses
-* Internet Protocol (IP) - Primary network protocol used on the internet (IPv4, IPv6)
-
-#### OSI 4 - Transport Layer (End-to-End Connections & Reliability)
-* "Post Office" layer (TCP [Transmission Control Protocol], UDP [User Datagram Protocol])
-* Ensures that data arrives safely at its destination
-* **Segments** and reassembles data into a data stream
-
-#### OSI 5 - Session Layer (Interhost Communication)
-* Responsible for setting up, managing, and tearing down sessions between OSI 6
-* Coordinates communication between systems (Start, Stop, Restart)
-
-#### OSI 6 - Presentation Layer (Data Representation & Encryption)
-* Ensures that data transferred from one system's OSI 7 can be read by the OSI 7 on another computer.
-* Character encoding; acts as the translator and formatter (English, Chinese characters, etc)
-* Application Encryption (HTML Converted to ASCII Format)
-
-#### OSI 7 - Application Layer (Network Process to Application)
-* Where users communicate to the computer 
-* The interface between apps and the network
-* Apps don't reside in OSI 7, but instead interfaces with OSI 7 Protocols (Chrome interfaces with the HTTP Protocol)
-* Ex: Google Chrome, Gmail, Outlook
 </details>
 
 <details>
-  <summary>TCP/IP (Transmission Control Protocol / Internet Protocol)</summary>
+  <summary>IP Addresses</summary>
 
-## 7. TCP/IP
+## IP Addresses
 
-#### TCP/IP Model
-* TCP/IP Suite is the most common used protocol suite in networking.
-* The protocol suite in which the internet was built.
-* The standard for computer networking
-![TCP/IP Model](https://cl.ly/a22c9148b4b0/Image%202019-02-25%20at%204.53.05%20PM.png)
+#### IP & MAC Addresses reviewed
+* IP Addresses
+    * Network (OSI 3)
+    * Logical
+    * network-to-network communication via routers (WAN)
+* MAC Addresses
+    * Data Link (OSI 2)
+    * Physical
+    * internetwork communication via hubs, switches, routers (LAN)
 
-#### Network Layer Protocols
-* ARP - Address Resolution Protocol
-    * Resolves IP Addresses to MAC Address
-    * Finds the hardware address of a host from a known IP Address
-    * Without ARP, nothing can communicate across the network
-![ARP](https://cl.ly/9bba16e9a99f/Image%202019-02-25%20at%204.57.10%20PM.png)
-* IPv4 - Internet Protocol Version 4
-    * Primary internet protocol
-    * Addresses and transports data from one network node to another
-    * "The Moving Truck of the Internet" - moves data computer A - internet - computer B
-    * 32bit - ~4.2billion addresses (ex: 192.168.1.1)
-* IPv6 - Internet Protocol Version 7
-    * Next generation of Internet Protocol
-    * 128 bit - 340TTT addresses
-* ICMP - Internet Control Message Protocol
-    * PING command - Sends management messages between systems
-    * provides error checking and reporting functionality (Tool for troubleshooting networks)
-
-#### Transport Layer Protocols
+#### IP Address Components
+* An IP Address is broken down into 2 parts:
+    * Network Address (Uniquely identifies each network - 192.168.x.x)
+    * Host Address (Uniquely identifies each machine on a network - xxx.xxx.1.1)
+* Network Address + Host Address = IP Address
+* Class A (128:16m), B (16k:65k), C(2m:254) of IPv4
+![identifying-classes](https://cl.ly/9d261619e6a3/Image%202019-02-25%20at%206.48.29%20PM.png)
 
 </details>
 
 <details>
   <summary>Planning a Network</summary>
 
-## 8. Planning a Network
+## Planning a Network
 * Planning keeps the process focused and organized
 * Good plans produce the best results
 * Clients and Employers Expect it
