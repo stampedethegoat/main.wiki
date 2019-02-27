@@ -540,6 +540,7 @@
 
 <details>
 <summary>Programming Knowledge</summary>
+
 ## Programming Knowledge
 * Compiler (C, C++, Java) - changes from human readable language to bits
 * Transpiler (Haxe --> C++) - changes from human readable code to another human readable code
