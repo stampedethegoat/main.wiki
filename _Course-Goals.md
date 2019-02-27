@@ -1,7 +1,0 @@
-## Mathematics
-
-## Science
-
-## Economics
-
-## History
