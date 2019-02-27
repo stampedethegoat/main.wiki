@@ -594,9 +594,132 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 * Open up, be exposed, vulnerable, honest
 * Walking around more gives you more time to think and slows you down
 * You have to rehearse on video
+</details>
 
-</summary>
+<details>
+<summary>Consciousness Bias</summary>
 
+![main-idea](https://cl.ly/bd5bfa80d951/Image%202019-02-26%20at%2011.37.12%20PM.png)
 
+## Fundamental Principles to Make Relationships Work
+* Understand
+    * How people tick
+    * Why conflicts appear
+    * How we can deal with them
+    * Which steps you can take to build good relationships
 
+#### Be, Do Have
+* Being --> Doing --> Having
+* Mindset --> Actions --> Results
 
+#### What you will do
+![do](https://cl.ly/85c3a7a65a31/Image%202019-02-26%20at%2010.44.11%20PM.png)
+
+#### Learning Principle
+* Learning Mindset vs Knowing Mindset
+* The Knowing Mindset is the reason for any conflict and why relationships suffer
+* The Knowing Mindset kills any team spirit or relationship
+* We do not see things as they are, we see things as we are.
+* To connect & collaborate, we must switch our perspective to the other person's vantage point and learn what the other person sees.
+* Switch from **Knower** to **Learner**
+* Learner Mindset - Wants to understand the perspective of the other
+
+#### Powerful Tool for Conflicts
+* Observe! Then Practice! I would like to understand...
+* Use it in Confrontations. Whenever we need to explain ourselves, we are put in a subservient position
+* You never want to be in a situation where you need to defend or explain yourself.
+* Whenever you find that you explain yourself, shift to the Learner Mindset.
+* When you shift to the Learner Mindset, you shift the energy to have the other person explain themselves, which gives you more power.
+* For the Learner Mindset to work, you must be genuinely interested in the other person's point of view.
+
+#### Actor-Reactor Principle (Moving from Manager to Leader)
+* Perceived as Manager or Leader
+* Trust & Accountability
+* As a Reactor, you signal to others that you are a victim of outside circumstances.
+* Especially in higher positions, advancing in your job to higher levels is based on perception, not performance.
+* Shift to the Actor Mindset. You share in the responsibility of the issue. 
+* Response-Ability is the ability to respond.
+* We play a part in every problem that's in front of us.
+
+#### Applying the Actor-Reactor Principle
+* Observe
+    * Do they find excuses?
+    * Do they blame others?
+    * Is he/she a real leader?
+* Try it yourself
+    * Do you find excuses?
+    * Am I an actor or reactor?
+    * What if I shared in the Responsibility?
+* The Actor-Reactor Principle determines whether we live life as a victim, or whether we decide to take the driver's seat.
+![circle-of-discretion](https://cl.ly/76e0c58f39ba/Image%202019-02-26%20at%2011.03.27%20PM.png)
+* Take partial responsibility
+* Learner mindset - ALWAYS involves communication
+* Circle of Discretion
+
+## Communicating with Power and Authenticity
+
+#### Introduction
+* In anything that you want to do, you need to be able to communicate
+* The problem is most of us never learned how to communicate effectively and authentically.
+* Create respect, connection & trust through your communication.
+* The "Unspoken Dialogue" determines the quality of the conversation.
+* A win-win way to communicate
+    * Active Listening
+    * Speak with Authentic Power
+
+#### Active Listening: Why you need to listen before you speak
+* Listen to the deeper needs.
+* If we don't hear people, they push harder.
+* Every conversation is always about feelings & needs.
+* All we want to be is heard.
+* Once people are heard empty, they are ready to listen.
+* Only once they feel like they have been heard, can they take in what you have to say.
+
+#### Active Listening: The Most Important Points to Remember
+* If in a conflict:
+    * Look beyond words. Listen to their needs.
+    * Reflect!
+    * Try asking sincerely, what do you need from me?
+    * When the other person feels heard, they will let you know.
+    * It's not about you
+    * Mindset is more important than words.
+
+#### Effective Communication
+* Communicate that reflects respect & trust rather than conflict & resistance
+* The way most of us communicate increases resistance and distrust.
+* First, listen until the other party feels heard.
+* Then, it's our turn to express ourselves.
+* No judgment, No accusation, No "You", Expresses concerns & needs, Expresses Values
+* 4 steps for communicating with Power & Authenticity
+    * State the issue of discussion (when I hear or when I see)
+    * Express your Feeling (I feel...) 
+    * State your Need (I need...) 
+    * Request Action
+
+#### Summary of Effective Communication
+* What you think is more important than what you say. Pay attention to your mindset.
+    * Understand the other Pains & Needs.
+* All people want to be is heard.
+* Any conversation is about feelings and needs.
+    * Don't just listen to the words.
+    * Listen & Reflect the Feelings & Needs.
+    * Become clear about your feelings & needs.
+* Don't try it in a board meeting right away.
+    * Listen how others communicate
+    * Detect what's going on underneath the surface
+
+#### Opportunity to Build Trust & Connection
+* Conflicts are the best opportunity to build trust & intimacy
+* The quality of a relationship is determined by the space between the people in which conflicts can be addressed.
+* During a conflict, good relationships provide a space where you can be vulnerable. Without judgment.
+* Basic setup of any conflict
+    * We believe there's a right and a wrong
+    * Sacrifice something important to us if we give in
+* You can always use a conflict to strengthen the relationship
+* As you shift to the level of needs - the deeper desires - you will change the conversation.
+
+#### Dealing with Conflicts
+* "I have been thinking about the situation... I realized that I never asked what you need from me. Can you let me know?"
+* Ask yourself "Do you get your needs met?". If no, there's no reason that we can't walk away.
+
+</details>
