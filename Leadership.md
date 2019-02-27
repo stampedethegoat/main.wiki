@@ -578,3 +578,25 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 * Decide what Leadership means to you
 
 </details>
+
+<details>
+<summary>Public Speaking</summary>
+
+#### Introduction
+* Public Speaking is actually really intimate
+* There are people there, stare into their eyes, vulnerability and honesty is appreciated
+* A speech is an opportunity to put a couple of ideas into the spotlight
+
+#### Focus on 5 points
+* Dumb it down to 5 ideas. Then think of a story of each one.
+* If you can't flush out your ideas with ideas, visuals, stories, then your audience will lose you.
+* Walk the Room as if you Own the Room, Walk with Confidence
+* Open up, be exposed, vulnerable, honest
+* Walking around more gives you more time to think and slows you down
+* You have to rehearse on video
+
+</summary>
+
+
+
+
