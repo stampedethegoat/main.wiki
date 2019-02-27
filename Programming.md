@@ -546,6 +546,7 @@
 
 <details>
   <summary>Variables</summary>
+
 ## Variable Usage
 
 ``` sh
