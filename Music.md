@@ -1,57 +1,57 @@
-[Breakeven](https://tabs.ultimate-guitar.com/tab/the_script/breakeven_chords_733647)  
+[Breakeven](https://tabs.ultimate-guitar.com/tab/the_script/breakeven_chords_733647)        
 [Let it go](https://tabs.ultimate-guitar.com/tab/james_bay/let_it_go_chords_1680532)  
-[Latch](https://tabs.ultimate-guitar.com/tab/sam_smith/latch_chords_1490513)
+[Latch](https://tabs.ultimate-guitar.com/tab/sam_smith/latch_chords_1490513)  
+  
+[Tears in Heaven](https://tabs.ultimate-guitar.com/tab/eric_clapton/tears_in_heaven_chords_627220)    
+[Can you feel the Love Tonight](https://tabs.ultimate-guitar.com/tab/misc_cartoons/the_lion_king_-_can_you_feel_the_love_tonight_chords_1738209)  
+[Oceans](https://tabs.ultimate-guitar.com/tab/hillsongs/oceans_chords_1468013)    
+[Fly me to the Moon](https://tabs.ultimate-guitar.com/tab/frank_sinatra/fly_me_to_the_moon_chords_335196)  
+  
+[It Ends Tonight](https://tabs.ultimate-guitar.com/tab/the_all-american_rejects/it_ends_tonight_chords_204675)     
+[Fall for you](https://tabs.ultimate-guitar.com/tab/secondhand_serenade/fall_for_you_chords_630290)   
+[Sorry Seems to be the Hardest Word](https://tabs.ultimate-guitar.com/tab/elton_john/sorry_seems_to_be_the_hardest_word_chords_713274)  
+[Love yourself](https://tabs.ultimate-guitar.com/tab/justin_bieber/love_yourself_chords_1780199)  
+[Cold Water](https://tabs.ultimate-guitar.com/tab/major_lazer/cold_water_chords_1862744)  
+  
+[Digital Love](https://tabs.ultimate-guitar.com/tab/daft_punk/digital_love_chords_932145)  
+[Something About Us](https://tabs.ultimate-guitar.com/tab/daft_punk/something_about_us_chords_645697)  
+[Iris](https://tabs.ultimate-guitar.com/tab/goo_goo_dolls/iris_chords_54512)  
+[I’ll be](https://tabs.ultimate-guitar.com/tab/edwin_mccain/ill_be_chords_26898)  
 
-Tears in Heaven
-Can you feel the Love Tonight
-Oceans
-Fly me to the Moon
+[Your Song](https://tabs.ultimate-guitar.com/tab/elton_john/your_song_chords_29113)  
+[Blackbird](https://tabs.ultimate-guitar.com/tab/the_beatles/blackbird_chords_718548)  
+[Only One](https://tabs.ultimate-guitar.com/tab/kanye_west/only_one_chords_1699629)    
+[Hey Jude](https://tabs.ultimate-guitar.com/tab/the_beatles/hey_jude_chords_17275)  
+  
+[The Scientist](https://tabs.ultimate-guitar.com/tab/coldplay/the_scientist_chords_42050)  
+[When I was your Man](https://tabs.ultimate-guitar.com/tab/bruno_mars/when_i_was_your_man_chords_1198871)    
+[Drops of Jupiter](https://tabs.ultimate-guitar.com/tab/train/drops_of_jupiter_chords_1433)    
+[Soul Sister](https://tabs.ultimate-guitar.com/tab/train/hey_soul_sister_chords_884388)    
 
-It Ends Tonight Fall for you
-Sorry Seems to be the Hardest Word
-Love yourself
-Cold Water
+[Perfect](https://tabs.ultimate-guitar.com/tab/ed_sheeran/perfect_chords_1956589)   
+[Im Yours](https://tabs.ultimate-guitar.com/tab/jason_mraz/im_yours_chords_468625)  
+[By Chance](https://tabs.ultimate-guitar.com/tab/j_r_a_/by_chance_you_and_i_chords_970287)  
+[Back At One](https://tabs.ultimate-guitar.com/tab/brian_mcknight/back_at_one_chords_734160)  
 
-Digital Love
-Something About Us
-Iris
-I’ll be	
-
-Your Song
-Blackbird
-Only One
-Hey Jude
-
-The Scientist
-When I was your Man
-Drops of Jupiter
-Soul Sister
-
-Perfect
-Im Yours
-By Chance
-Back At One
-
-My Way
-Have yourself a merry little christmas
-Forest Gump
+[My Way](https://tabs.ultimate-guitar.com/tab/frank_sinatra/my_way_chords_383263)  
+[Forest Gump](https://tabs.ultimate-guitar.com/tab/frank_ocean/forrest_gump_chords_1168351)  
+[Self Control](https://tabs.ultimate-guitar.com/tab/frank_ocean/self_control_chords_1869042)   
 	
-Self Control
-Wonderful Tonight
-I took a Pill in Ibiza
-Iris - Mike Posner
+[Wonderful Tonight](https://tabs.ultimate-guitar.com/tab/eric_clapton/wonderful_tonight_chords_666288)  
+[I took a Pill in Ibiza](https://tabs.ultimate-guitar.com/tab/mike_posner/i_took_a_pill_in_ibiza_chords_1784262)   
+[Iris - Mike Posner](https://tabs.ultimate-guitar.com/tab/mike_posner/iris_chords_1842613)  
 
-As Lovers Go
-Thinking Out Loud
-Dive
+[As Lovers Go](https://tabs.ultimate-guitar.com/tab/dashboard_confessional/as_lovers_go_chords_133189)  
+[Thinking Out Loud](https://tabs.ultimate-guitar.com/tab/ed_sheeran/thinking_out_loud_chords_1486860)   
+[Dive](https://tabs.ultimate-guitar.com/tab/ed_sheeran/dive_chords_1956579)   
 
-Wrecking Ball
-Move On
-Thank you Next
+[Wrecking Ball](https://tabs.ultimate-guitar.com/tab/miley_cyrus/wrecking_ball_chords_1414450)  
+[Move On](https://tabs.ultimate-guitar.com/tab/mike_posner/move_on_chords_2566134)   
+[Thank u Next](https://tabs.ultimate-guitar.com/tab/ariana_grande/thank_u_next_chords_2509989)  
 
-Hero
-Forget you
-Halo
+[Hero](https://tabs.ultimate-guitar.com/tab/enrique_iglesias/hero_chords_372548)   
+[Forget you](https://tabs.ultimate-guitar.com/tab/cee_lo_green/forget_you_chords_1031317)  
+[Halo](https://tabs.ultimate-guitar.com/tab/759809)  
 
-This I promise you
-Take a Bow
+[This I promise you](https://tabs.ultimate-guitar.com/tab/nsync/this_i_promise_you_chords_6741)  
+[Take a Bow](https://tabs.ultimate-guitar.com/tab/rihanna/take_a_bow_chords_661479)
