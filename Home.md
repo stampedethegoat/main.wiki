@@ -4,6 +4,8 @@
 
 [Facebook](https://www.facebook.com/benbasuni)
 
+[Instagram](https://www.instagram.com/ben.basuni/)
+
 ### Education
 
 [Udemy](https://datadog.udemy.com/organization/home/)
