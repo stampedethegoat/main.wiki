@@ -1,3 +1,5 @@
+<details>
+<summary>Hardware</summary>
 ## Hardware
 
 #### Base 2
@@ -35,7 +37,10 @@
 #### Temporary & Persistent Memory
 * RAM - Volatile/Temporary
 * Hard Drive - Non-volatile/Persistent
+</details>
 
+<details>
+<summary>Hardware</summary>
 ## Programming Knowledge
 * Compiler (C, C++, Java) - changes from human readable language to bits
 * Transpiler (Haxe --> C++) - changes from human readable code to another human readable code
@@ -55,5 +60,12 @@
 #### Programming, Scripting & Markup Language
 ![programming-languages](https://cl.ly/90d98fa07870/Image%202019-02-26%20at%205.48.38%20PM.png)
 
-
+#### Programming Paradigm
+* Paradigm - A pattern or model
+    * Assembly - Line upon line. Precept upon precept.
+    * Procedural - Set of subroutines (functions)
+    * Functional - Functions ONLY, functions are the values
+    * OOP - Object Oriented Programming (All about manipulating and accessing objects)
+ 
+</details>
 
