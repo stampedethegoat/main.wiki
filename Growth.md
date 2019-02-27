@@ -4,7 +4,7 @@
 <summary></summary>
 -->
 
-## Great Content
+## Persuadability
 <details>
   <summary>Persuadability and Open-Mindedness</summary>
 
