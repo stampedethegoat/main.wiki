@@ -4,4 +4,10 @@ Projects, Wikis, Bowery Farming, YT videos, hackdays.
 
 ## Datadog
 
+#### Metrics
+#### Monitors
+#### Processes
+#### Infrastructure List
+#### APM
+
 ## Other
