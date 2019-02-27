@@ -742,6 +742,29 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 * Choose a logical order of your **SECTIONS**
 * Add notes about things to do in the beginning, middle, and end to make it effective.
 
+## Beginning 
+* The first 15 minutes can make or break a class.
+* You want to make the best impression in the beginning
+  * What am I going to learn in this course?
+  * What will I be able to do by the end of this course?
+  * Who is the instructor? 
+* Plan a Quick Win
+  * Reflection activity, quiz, brainstorm
+
+## Middle
+* Intros and Outros of a section
+* Everytime you begin an intro, you should feel like you are starting something new.
+  * Get students excited
+  * Activate prior knowledge
+* Everytime you end an outro, you should feel like you have accomplished something
+  * Recap
+  * Summarize
+  * Transition to next steps
+
+## End
+* Students who are feel more rewarded, feel good about themselves
+* Go back and polish your outline
+
 </details>
 
 ## Customer Service
@@ -757,3 +780,4 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 ## Bottom Line
 ![bottom-line](https://cl.ly/bbc4448997d7/Image%202019-02-27%20at%201.03.06%20AM.png)
 </details>
+
