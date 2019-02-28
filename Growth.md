@@ -4,6 +4,144 @@
 <summary></summary>
 -->
 
+## Leadership & Management
+<details>
+<summary>The Leader Within</summary>
+
+## Leadership in Today's Business World
+* Bearing - determines how you are seen by those you would influence
+* Courage - Moral and Physical
+* Decisiveness - Don't confuse with Inflexibility
+* Dependability - Those being led need leaders who are genuinely concerned for the welfare of those they are leading. They need role models
+* Endurance & Patience
+* Enthusiasm - More than Attitude
+* Initiative and Integrity
+* Judgment - Leaders exercise Sound Judgment
+* Sense of Justice - Set, articulate, model and hold everyone to the same measure
+* Knowledge - Know your Business
+* Loyalty - Must be given to you be the people you lead
+* Tact and Unselfishness
+
+## The Meaning of Leadership
+* Only "you" can define what leadership means in your life
+* Don't allow others to dictate your morals, values, and personal style
+* Organizational Leadership Involves
+    * Establishing a clear vision
+    * Sharing that vision with others so that they will follow willingly
+    * Providing the information, knowledge and methods to realize that vision
+    * Coordinating and balancing the conflicting interests of all members and stakeholders
+* A leader steps up in times of crisis and is able to think and act creatively in difficult situations.
+
+## Finding the Leader Within
+* Do you have a passion for a goal
+* A desire to put others in front of yourself
+* An attitude of team
+* A desire and ability to take action even in the face of adversity
+* Allowing others to define you will results in the inability to identify your true role in leadership
+* Be true to your Morals and Values
+* Passion, desire, attitude of team, ability to take action
+* Be the kind of leader that you would follow
+
+## Impact on Leadership Styles
+* A leader is more than a CEO, president, professional athlete
+* Leader influences others in a positive manner and makes a difference in the world and in their own lives
+* Best leaders learn from their failures
+    * Failure does not dictate ability to be a leader
+    * Don't let others define you
+
+## Building your Leadership Profile
+* What is your passion?
+* What are your personal goals and objectives?
+* Is stature/job title what you are reaching for?
+* Do you wish to "make a difference"?
+* Do you have the personal passion, will, desire to pursue any type of leadership role?
+* Think out of the box
+* Decide what Leadership means to you
+</details>
+
+<details>
+<summary>Delegation for Managers</summary>
+
+#### Quick Overview
+![quick-overview](https://cl.ly/71eeae7a1068/Image%202019-02-26%20at%209.09.23%20AM.png)
+
+## Before Delegation
+#### Determine what to delegate
+* Know what you want
+    * Be prepared and know exactly what you want before you delegate it
+* Start with Small Tasks
+    * Delegate smaller tasks first that help you and your employee build trust over time
+    * Consider starting with non-critical tasks first 
+* Avoid delegating Sensitive Tasks
+
+#### Determine who to delegate
+* Know your Team's Capabilities
+    * Look for the right "role-person" fit
+    * big-picture --> creative tasks
+    * detail-oriented --> financial tasks
+* Look for Leaders
+
+## During Delegation
+#### Explain the Task Clearly
+* Set up a Short Meeting
+    * Schedule a quick meeting to go over the task verbally
+    * This gives them the chance to absorb the task better and discuss it with you
+* Be direct and Go Slow
+    * Explain the task by being 100% clear and direct
+    * Show a demonstration/sample of what you're looking for
+* Verify Understanding
+    * Confirm that your employee fully understands the task
+
+#### Describe Goals, not Actions
+* Avoid being Prescriptive
+    * Focus on the "What" not the "How" 
+    * Let your team members "own" the task
+* Confirm Commitment to Results
+    * Your success means <end_goal>. This assignment will <benefits>.
+* Set expectations about Process
+    * Task delegation is a learning process for both
+    * Set expectations about the process upfront that you'll give them feedback
+
+#### Give a clear timeline
+* Be Specific on Deadlines
+    * A task that doesn't have a deadline will never get done
+    * You can also set a soft deadline if needed
+* Schedule Checkpoints
+    * To check in with your subordinate and ensure how things are going
+
+#### Describe the Authority Level
+* Set Clear Limits
+* Define a Guidance Process
+    * Err on the side of caution and have them ask you first
+    * Think through potential options, come up with recommendations, explain why you chose the recommendation
+
+#### Put it in Writing
+* Don't rely on Verbal Requests
+    * Always follow up in writing
+    * Don't rely on verbal task assignment because people naturally forget details
+    * On paper, your subordinate gets reference points to go back to and review
+* Use a Template
+    * Save time and be consistent with future task assignments
+    * Serves as a checklist
+
+## After Delegation
+
+#### Check In
+* Do not Disappear
+    * Check in with your employee, especially in the early stages
+* Avoid micromanaging
+
+#### Give Meaningful Feedback
+* Share 2 types of feedback
+    * What went well - positive feedback
+    * What can be Improved - areas of potential development
+* Allow for Mistakes
+    * Be patient and don't get too frustrated
+    * Focus on solving the problem
+    * Keep in mind that this is a process
+</details>
+
+
 ## Persuadability & Public Speaking
 <details>
   <summary>Persuadability and Open-Mindedness</summary>
@@ -137,6 +275,288 @@ Nobody is perfect. Have a commitment to constant never ending self-correction. L
 </details>
 
 <details>
+<summary>Public Speaking</summary>
+
+#### Introduction
+* Public Speaking is actually really intimate
+* There are people there, stare into their eyes, vulnerability and honesty is appreciated
+* A speech is an opportunity to put a couple of ideas into the spotlight
+
+#### Focus on 5 points
+* Dumb it down to 5 ideas. Then think of a story of each one.
+* If you can't flush out your ideas with ideas, visuals, stories, then your audience will lose you.
+* Walk the Room as if you Own the Room, Walk with Confidence
+* Open up, be exposed, vulnerable, honest
+* Walking around more gives you more time to think and slows you down
+* You have to rehearse on video
+</details>
+
+## Creativity & The Brain
+<details>
+  <summary>Happiness Hormones</summary>  
+
+## [Happiness Hormones](https://datadog.udemy.com/happinesshormones/learn/v4/content)
+
+#### Happy Chemicals 
+```
+* Dopamine   - Motivation   - Say Thank You!
+* Oxytocin   - Love         - Be Kind!
+* Serotonin  - Confidence   - Say Thank You! Be Kind! Exercise!
+* Endorphins - Pain Killing - Exercise!
+```
+
+#### Happy Hacks
+1. The Gift of Gratitude
+    * Say thank you. Be thankful for what you have; you'll end up having more. Be grateful to be alive every day.
+2. The Gift of Kindness
+    * Smile more often. Give the gift of your attention to people. Be a good listener.
+3. The Gift of Movement
+4. The Gift of Deep Sleep
+    * A good laugh and a long sleep are the best cures in the doctor's book
+
+#### Summary
+* The state you live in determines your experience of life
+* Love and kindness are never wasted. They always make a difference. They bless the one who receives them and they bless you the giver.
+
+## [3. Basics of Meditation - Deepak Chopra](https://datadog.udemy.com/basics-of-meditation-with-deepak-chopra/learn/v4/content)
+The soul is that part of your consciousness that exists beyond both mind and body.   
+The key to understanding the nature of the soul is to turn your attention within and become the silent witness.   
+The silent witness is awareness itself.   
+It is that part of yourself that is beyond thoughts and feelings of the moment, that never tires and never sleeps.    
+Recognize that this silent witness is always there.    
+You glimpse this part of you when the chatter of your thoughts is silenced by meditation.   
+The simplest way to determine if you are meditating correctly is to ask yourself if you are meditating easily and effortlessly.   
+Your attention should be fluid and relaxed, not rigid or fixed.
+
+#### 3 Things to Achieve Fulfillment in your Life
+* Dharma - Essence of your Individuality 
+    * What are my natural talents?
+    * What do I most enjoy doing?
+* Artha - Material Abundance
+    * You deserve and are capable of creating abundance in ways that enhance your happiness and contribute to the harmony of your community.
+* Kama - The intention to create and sustain harmonious relationships.
+* Moksha - Freedom to be happy, creative, to love.
+
+</details>
+
+<details>
+  <summary>Skyrocket your Creativity</summary>
+  
+## [Skyrocket your Creativity](https://datadog.udemy.com/skyrocket-creativity-get-better-ideas/learn/v4/content)
+1. Word Association and List Making
+    * Your FIRST idea is usually your WORST idea.
+    * Brainstorming Exercise
+        * 2 minutes
+        * Fill up the page
+        * Don't think too hard
+
+2. Go Outside and Play!
+    * Use the power of Reverse Psychology
+    * Get out of your studio or office. Go do something that inspires you.
+    * Have a pen and paper to jot down your ideas
+
+3. Put your Subconscious to Work
+    * Think about your problem or situation right before falling asleep.
+
+4. Quantity Begets Quality
+    * Try making many versions of your work as possible without fussing too much over any of them
+    * Or have multiple projects going on at the same time and divide your time between them according to what you most feel like working on
+
+5. Design Thinking
+    * It's a form of solution-based thinking
+    * Start with a goal instead of banging your head over a specific problem.
+    * Consider both present and future conditions so that you can explore multiple, alternate solutions simultaneously.
+
+    * Start defining a problem you have.
+    * Now flip your thinking to imagine a desirable future goal.
+    * Use design thinking to explore all aspects of the problem and find multiple, creative solutions that are actionable and doable.
+
+6. Creativity in your Daily Life
+    * Try doing old things in a new way.
+    * Take a new route to work, try new food at lunch, talk to someone you normally wouldn't.
+    * Be more playful, add toys to your work area, have photos of loved ones, put up a calendar that speaks to your passions and interests
+    * Do something surprising or unexpected. Plan something fun for the future.
+    * Be mindful
+ 
+7. Creative Visualization
+    * Write down the things that you want as if they are already happening in the present.
+    * Use positive language.
+
+[Canva](https://canva.com)  
+[Stencil](https://getstencil.com/)  
+[Wix](https://wix.com)  
+[Gimp](https://www.gimp.org/downloads/)  
+[Powtoon](https://powtoon.com)  
+ 
+</details>
+
+<details>
+  <summary>Neuroscience Reframing</summary>  
+
+##  Amygdala and Emotion Regulation
+
+![4-layers-of-learning](https://cl.ly/24eb917cba87/Image%202019-02-25%20at%209.54.03%20PM.png)
+
+#### Amygdala Intro
+* Kick-starts the threat response
+* Reacts to physical dangers and symbolic ones
+* Can flood the thinking brain (reacts within 80ms)
+![amygdala](https://cl.ly/5ad743aea559/Image%202019-02-25%20at%209.56.47%20PM.png)
+![amygdala-2](https://cl.ly/9da5b6eb6cfc/Image%202019-02-25%20at%209.57.12%20PM.png)
+
+#### Triggers of the Amygdala
+* Status
+    * Human beings are hypersensitive to status
+* Micromessages (small subtle nonverbal messages, can strengthen/weaken people in social interactions)
+    * Amygdala is a World Champion in picking up micromessages
+    * We each send out 2000 - 4000 micromessages per day
+* Goals too big
+    * When goals are too big and overwhelming
+    * Large goal --> Fear --> Access to Cortex Restricted --> Failure
+    * Small goal --> Fear bypassed --> Cortex engaged --> Success
+
+#### Neuron Sayings
+* Neurons that fire together, wire together.
+* Neurons that are out of sync, fail to link.
+* Neurons that fire apart, wire apart.
+
+#### Amygdala Activation
+* Can profoundly reduce performance
+* "Steals" the blood and energy needed for conscious processing
+* Make the brain "go automatic"
+
+#### Hippocampus & Amygdala Inverse Relationship
+* Amygdala has an inverse proportional relationship between amygdala and the hippocampus
+* Hippocampus grows through exercise, healthy diet, beauty sleep, & meditation
+
+## What Happens in the brain when you Reframe?
+
+#### Anger
+* Expression
+    * Strengthens connections between experience and emotion
+    * "Neurons that fire together, wire together"
+    * Paves the way for an **amygdala hijack**
+    * Leaves (lasting) memories in others
+* Suppression
+    * Amygdala activity increases
+    * Memory goes down
+    * Fails to diminish what prompted to suppress
+    * Blood pressures (in others) go up
+* We can change the way we feel by changing the way we think
+
+## Benefit Finding
+
+* Benefit Finding means to
+     * Identify benefits of events that have happened and
+     * Spot potential benefits of events that are about to happen or may happen
+* Seeing the positive in the negative (Finding the benefits)
+
+## Robinson Crusoe Reframing
+
+* Negative, BUT Positive
+* Changing our attention literally changes the brain
+* Complement the Negatives with a Positive
+* Knowing the Robinson Crusoe method helps you identify and thus reach to framings that build resourcefulness. It will help you create useful paths in the forest, thus gently helps move your way.
+![robinson-crusoe](https://cl.ly/563cb9be022c/Image%202019-02-25%20at%2010.16.20%20PM.png)
+
+## Question your Assumptions
+* If you really want to grow pondering the content of an experience or the process as such, you won't do the trick. Only when you question your assumptions you believe your values your frame and reflect upon those premises and filters, you pave the way for so called **transformative learning.**
+* Content reflection, Process reflection, Premise Reflection
+
+#### Confirmation Bias
+* We filter information in a way that supports the beliefs and ideas we already have
+* Self fulfilling prophecies (limited expectations bring limited results, high expectations lead to exceptional results)
+* We cannot see and understand what we do know.
+* We interpret our experiences by the categories we are familiar with and most of what we perceive is variations of what themes are really alive in us.
+
+## 3 Perceptual Positions
+* Self - point of view from me.
+* Other 
+    * I want to understand the world from your point of view
+    * I want to know what you know in the way that you know it.
+    * I want to understand the meaning of your experience to walk in your shoes to feel things as you feel them.
+* Observer (Metta position)
+    * Offers a way to dissociate from the entire event/conversation
+    * Allows you to gain some sense of distance to observe, to witness, to feel neutral, and to appreciate both self and other
+    * You are not emotionally engaged in the situation
+* When it can be done successfully in such a sensitive area, it can be done in all areas!
+ 
+</details>
+
+## Negotiating
+<details>
+  <summary>Instant Negotiating Skills</summary>
+
+#### Bargaining
+* Distributing Bargaining - "Divide the Pie" negotiation scenarios.
+* Integrative Bargaining - A shift that should benefit both parties.
+* Agreement Space - The universe of possible deals that could be made between parties involved in some negotiation.
+* Optimal Agreement - When there are no additional trade-offs that would increase both parties' satisfaction with the deal.
+* Be open about your issues, your preferences, your interests
+* Simultaneously, creating and claiming value at the negotiation table
+
+#### 3 Key Concepts (BATNA, Issues, and Interests)
+
+* Best Alternative to a Negotiated Agreement (BATNA) - The most advantageous alternative course of action a party can take if negotiations fail and an agreement cannot be reached
+* Issue - A matter that is in dispute between 2 or more parties
+* Interests - A state of curiosity or concern about or attention to something
+
+#### How to create an Advantage through Preparation
+* Knowing your BATNA will help you know when you're in and out of the "deal zone"
+* Prior to negotiations, identify the key issues and classify them into those that are yours, theirs, and shared.
+* Break their issues into parts and identify which parts are relatively "inexpensive" vs "expensive" to you.
+* As negotiations get increasingly complex and important, use a worksheet to prepare more comprehensively.
+
+#### Claiming Value while Giving Value
+* Reciprocity - The practice of exchanging things with others for mutual benefit
+* Talk about Interests rather than Issues
+* Frame negotiations as opportunities to solve problems and co-create through discussions and conversations, not haggling sessions.
+
+#### Labeling
+* Be open about the cost of making a concession
+* Identify the benefits that the concession would make to the other side
+* Legitimize why you held your previous positions
+
+#### Concessions
+* It's better to break up the things that you want in little pieces
+* Step by step
+
+#### Communication
+* Find the authority behind the deal. Work as closely with the "dealmaker" as you can.
+* Any time you share information about your position, get strategically valuable information from them in return.
+* Trust, but verify. If you're discussing one of their positions, look into their data and interpretation method for gaps in their logic.
+* Try to generate multiple advantageous options whenever possible -- both during negotiations and in the offer stage.
+
+#### Intangible Outcomes
+* How do the feel about the outcome?
+* Does the deal allow them to "save face"?
+* Did the think the process was fair?
+* Did they build sustainable relationships?
+
+#### Rule of Thumb
+* People often evaluate the quality of a deal on its "intangible", not tangible deal outcomes
+* A good rule of thumb in negotiations is "be hard on the problem and soft on the people"
+* Visualize how a good deal could happen and remember all the stakeholders you're representing.
+
+</details>
+
+## Customer Service
+
+<details>
+<summary>Brilliant Customer Service</summary>
+
+## Customer service first, everything else second.
+![customer-service](https://cl.ly/b60239939c82/Image%202019-02-27%20at%2012.57.46%20AM.png)
+![seven-questions](https://cl.ly/780e87570d44/Image%202019-02-27%20at%2012.58.24%20AM.png)
+![basic-questions](https://cl.ly/7d69245cc03e/Image%202019-02-27%20at%2012.58.57%20AM.png)
+![southwest-airlines](https://cl.ly/49130c1b9460/Image%202019-02-27%20at%201.00.53%20AM.png)
+## Bottom Line
+![bottom-line](https://cl.ly/bbc4448997d7/Image%202019-02-27%20at%201.03.06%20AM.png)
+</details>
+
+## Other
+
+<details>
 <summary>Consciousness Bias</summary>
 
 ![main-idea](https://cl.ly/bd5bfa80d951/Image%202019-02-26%20at%2011.37.12%20PM.png)
@@ -264,254 +684,6 @@ Nobody is perfect. Have a commitment to constant never ending self-correction. L
 
 </details>
 
-## Other
-
-<details>
-  <summary>Skyrocket your Creativity</summary>
-  
-## [Skyrocket your Creativity](https://datadog.udemy.com/skyrocket-creativity-get-better-ideas/learn/v4/content)
-1. Word Association and List Making
-    * Your FIRST idea is usually your WORST idea.
-    * Brainstorming Exercise
-        * 2 minutes
-        * Fill up the page
-        * Don't think too hard
-
-2. Go Outside and Play!
-    * Use the power of Reverse Psychology
-    * Get out of your studio or office. Go do something that inspires you.
-    * Have a pen and paper to jot down your ideas
-
-3. Put your Subconscious to Work
-    * Think about your problem or situation right before falling asleep.
-
-4. Quantity Begets Quality
-    * Try making many versions of your work as possible without fussing too much over any of them
-    * Or have multiple projects going on at the same time and divide your time between them according to what you most feel like working on
-
-5. Design Thinking
-    * It's a form of solution-based thinking
-    * Start with a goal instead of banging your head over a specific problem.
-    * Consider both present and future conditions so that you can explore multiple, alternate solutions simultaneously.
-
-    * Start defining a problem you have.
-    * Now flip your thinking to imagine a desirable future goal.
-    * Use design thinking to explore all aspects of the problem and find multiple, creative solutions that are actionable and doable.
-
-6. Creativity in your Daily Life
-    * Try doing old things in a new way.
-    * Take a new route to work, try new food at lunch, talk to someone you normally wouldn't.
-    * Be more playful, add toys to your work area, have photos of loved ones, put up a calendar that speaks to your passions and interests
-    * Do something surprising or unexpected. Plan something fun for the future.
-    * Be mindful
- 
-7. Creative Visualization
-    * Write down the things that you want as if they are already happening in the present.
-    * Use positive language.
-
-[Canva](https://canva.com)  
-[Stencil](https://getstencil.com/)  
-[Wix](https://wix.com)  
-[Gimp](https://www.gimp.org/downloads/)  
-[Powtoon](https://powtoon.com)  
- 
-</details>
-
-<details>
-  <summary>Happiness Hormones</summary>  
-
-## [Happiness Hormones](https://datadog.udemy.com/happinesshormones/learn/v4/content)
-
-#### Happy Chemicals 
-```
-* Dopamine   - Motivation   - Say Thank You!
-* Oxytocin   - Love         - Be Kind!
-* Serotonin  - Confidence   - Say Thank You! Be Kind! Exercise!
-* Endorphins - Pain Killing - Exercise!
-```
-
-#### Happy Hacks
-1. The Gift of Gratitude
-    * Say thank you. Be thankful for what you have; you'll end up having more. Be grateful to be alive every day.
-2. The Gift of Kindness
-    * Smile more often. Give the gift of your attention to people. Be a good listener.
-3. The Gift of Movement
-4. The Gift of Deep Sleep
-    * A good laugh and a long sleep are the best cures in the doctor's book
-
-#### Summary
-* The state you live in determines your experience of life
-* Love and kindness are never wasted. They always make a difference. They bless the one who receives them and they bless you the giver.
-
-## [3. Basics of Meditation - Deepak Chopra](https://datadog.udemy.com/basics-of-meditation-with-deepak-chopra/learn/v4/content)
-The soul is that part of your consciousness that exists beyond both mind and body.   
-The key to understanding the nature of the soul is to turn your attention within and become the silent witness.   
-The silent witness is awareness itself.   
-It is that part of yourself that is beyond thoughts and feelings of the moment, that never tires and never sleeps.    
-Recognize that this silent witness is always there.    
-You glimpse this part of you when the chatter of your thoughts is silenced by meditation.   
-The simplest way to determine if you are meditating correctly is to ask yourself if you are meditating easily and effortlessly.   
-Your attention should be fluid and relaxed, not rigid or fixed.
-
-#### 3 Things to Achieve Fulfillment in your Life
-* Dharma - Essence of your Individuality 
-    * What are my natural talents?
-    * What do I most enjoy doing?
-* Artha - Material Abundance
-    * You deserve and are capable of creating abundance in ways that enhance your happiness and contribute to the harmony of your community.
-* Kama - The intention to create and sustain harmonious relationships.
-* Moksha - Freedom to be happy, creative, to love.
-
-</details>
-
-<details>
-  <summary>Neuroscience Reframing</summary>  
-
-##  Amygdala and Emotion Regulation
-
-![4-layers-of-learning](https://cl.ly/24eb917cba87/Image%202019-02-25%20at%209.54.03%20PM.png)
-
-#### Amygdala Intro
-* Kick-starts the threat response
-* Reacts to physical dangers and symbolic ones
-* Can flood the thinking brain (reacts within 80ms)
-![amygdala](https://cl.ly/5ad743aea559/Image%202019-02-25%20at%209.56.47%20PM.png)
-![amygdala-2](https://cl.ly/9da5b6eb6cfc/Image%202019-02-25%20at%209.57.12%20PM.png)
-
-#### Triggers of the Amygdala
-* Status
-    * Human beings are hypersensitive to status
-* Micromessages (small subtle nonverbal messages, can strengthen/weaken people in social interactions)
-    * Amygdala is a World Champion in picking up micromessages
-    * We each send out 2000 - 4000 micromessages per day
-* Goals too big
-    * When goals are too big and overwhelming
-    * Large goal --> Fear --> Access to Cortex Restricted --> Failure
-    * Small goal --> Fear bypassed --> Cortex engaged --> Success
-
-#### Neuron Sayings
-* Neurons that fire together, wire together.
-* Neurons that are out of sync, fail to link.
-* Neurons that fire apart, wire apart.
-
-#### Amygdala Activation
-* Can profoundly reduce performance
-* "Steals" the blood and energy needed for conscious processing
-* Make the brain "go automatic"
-
-#### Hippocampus & Amygdala Inverse Relationship
-* Amygdala has an inverse proportional relationship between amygdala and the hippocampus
-* Hippocampus grows through exercise, healthy diet, beauty sleep, & meditation
-
-## What Happens in the brain when you Reframe?
-
-#### Anger
-* Expression
-    * Strengthens connections between experience and emotion
-    * "Neurons that fire together, wire together"
-    * Paves the way for an **amygdala hijack**
-    * Leaves (lasting) memories in others
-* Suppression
-    * Amygdala activity increases
-    * Memory goes down
-    * Fails to diminish what prompted to suppress
-    * Blood pressures (in others) go up
-* We can change the way we feel by changing the way we think
-
-## Benefit Finding
-
-* Benefit Finding means to
-     * Identify benefits of events that have happened and
-     * Spot potential benefits of events that are about to happen or may happen
-* Seeing the positive in the negative (Finding the benefits)
-
-## Robinson Crusoe Reframing
-
-* Negative, BUT Positive
-* Changing our attention literally changes the brain
-* Complement the Negatives with a Positive
-* Knowing the Robinson Crusoe method helps you identify and thus reach to framings that build resourcefulness. It will help you create useful paths in the forest, thus gently helps move your way.
-![robinson-crusoe](https://cl.ly/563cb9be022c/Image%202019-02-25%20at%2010.16.20%20PM.png)
-
-## Question your Assumptions
-* If you really want to grow pondering the content of an experience or the process as such, you won't do the trick. Only when you question your assumptions you believe your values your frame and reflect upon those premises and filters, you pave the way for so called **transformative learning.**
-* Content reflection, Process reflection, Premise Reflection
-
-#### Confirmation Bias
-* We filter information in a way that supports the beliefs and ideas we already have
-* Self fulfilling prophecies (limited expectations bring limited results, high expectations lead to exceptional results)
-* We cannot see and understand what we do know.
-* We interpret our experiences by the categories we are familiar with and most of what we perceive is variations of what themes are really alive in us.
-
-## 3 Perceptual Positions
-* Self - point of view from me.
-* Other 
-    * I want to understand the world from your point of view
-    * I want to know what you know in the way that you know it.
-    * I want to understand the meaning of your experience to walk in your shoes to feel things as you feel them.
-* Observer (Metta position)
-    * Offers a way to dissociate from the entire event/conversation
-    * Allows you to gain some sense of distance to observe, to witness, to feel neutral, and to appreciate both self and other
-    * You are not emotionally engaged in the situation
-* When it can be done successfully in such a sensitive area, it can be done in all areas!
- 
-</details>
-
-<details>
-  <summary>Instant Negotiating Skills</summary>
-
-#### Bargaining
-* Distributing Bargaining - "Divide the Pie" negotiation scenarios.
-* Integrative Bargaining - A shift that should benefit both parties.
-* Agreement Space - The universe of possible deals that could be made between parties involved in some negotiation.
-* Optimal Agreement - When there are no additional trade-offs that would increase both parties' satisfaction with the deal.
-* Be open about your issues, your preferences, your interests
-* Simultaneously, creating and claiming value at the negotiation table
-
-#### 3 Key Concepts (BATNA, Issues, and Interests)
-
-* Best Alternative to a Negotiated Agreement (BATNA) - The most advantageous alternative course of action a party can take if negotiations fail and an agreement cannot be reached
-* Issue - A matter that is in dispute between 2 or more parties
-* Interests - A state of curiosity or concern about or attention to something
-
-#### How to create an Advantage through Preparation
-* Knowing your BATNA will help you know when you're in and out of the "deal zone"
-* Prior to negotiations, identify the key issues and classify them into those that are yours, theirs, and shared.
-* Break their issues into parts and identify which parts are relatively "inexpensive" vs "expensive" to you.
-* As negotiations get increasingly complex and important, use a worksheet to prepare more comprehensively.
-
-#### Claiming Value while Giving Value
-* Reciprocity - The practice of exchanging things with others for mutual benefit
-* Talk about Interests rather than Issues
-* Frame negotiations as opportunities to solve problems and co-create through discussions and conversations, not haggling sessions.
-
-#### Labeling
-* Be open about the cost of making a concession
-* Identify the benefits that the concession would make to the other side
-* Legitimize why you held your previous positions
-
-#### Concessions
-* It's better to break up the things that you want in little pieces
-* Step by step
-
-#### Communication
-* Find the authority behind the deal. Work as closely with the "dealmaker" as you can.
-* Any time you share information about your position, get strategically valuable information from them in return.
-* Trust, but verify. If you're discussing one of their positions, look into their data and interpretation method for gaps in their logic.
-* Try to generate multiple advantageous options whenever possible -- both during negotiations and in the offer stage.
-
-#### Intangible Outcomes
-* How do the feel about the outcome?
-* Does the deal allow them to "save face"?
-* Did the think the process was fair?
-* Did they build sustainable relationships?
-
-#### Rule of Thumb
-* People often evaluate the quality of a deal on its "intangible", not tangible deal outcomes
-* A good rule of thumb in negotiations is "be hard on the problem and soft on the people"
-* Visualize how a good deal could happen and remember all the stakeholders you're representing.
-
-</details>
 
 <details>
   <summary>Strategic Thinking</summary>
@@ -572,159 +744,6 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 </details>
 
 <details>
-<summary>Delegation for Managers</summary>
-
-#### Quick Overview
-![quick-overview](https://cl.ly/71eeae7a1068/Image%202019-02-26%20at%209.09.23%20AM.png)
-
-## Before Delegation
-#### Determine what to delegate
-* Know what you want
-    * Be prepared and know exactly what you want before you delegate it
-* Start with Small Tasks
-    * Delegate smaller tasks first that help you and your employee build trust over time
-    * Consider starting with non-critical tasks first 
-* Avoid delegating Sensitive Tasks
-
-#### Determine who to delegate
-* Know your Team's Capabilities
-    * Look for the right "role-person" fit
-    * big-picture --> creative tasks
-    * detail-oriented --> financial tasks
-* Look for Leaders
-
-## During Delegation
-#### Explain the Task Clearly
-* Set up a Short Meeting
-    * Schedule a quick meeting to go over the task verbally
-    * This gives them the chance to absorb the task better and discuss it with you
-* Be direct and Go Slow
-    * Explain the task by being 100% clear and direct
-    * Show a demonstration/sample of what you're looking for
-* Verify Understanding
-    * Confirm that your employee fully understands the task
-
-#### Describe Goals, not Actions
-* Avoid being Prescriptive
-    * Focus on the "What" not the "How" 
-    * Let your team members "own" the task
-* Confirm Commitment to Results
-    * Your success means <end_goal>. This assignment will <benefits>.
-* Set expectations about Process
-    * Task delegation is a learning process for both
-    * Set expectations about the process upfront that you'll give them feedback
-
-#### Give a clear timeline
-* Be Specific on Deadlines
-    * A task that doesn't have a deadline will never get done
-    * You can also set a soft deadline if needed
-* Schedule Checkpoints
-    * To check in with your subordinate and ensure how things are going
-
-#### Describe the Authority Level
-* Set Clear Limits
-* Define a Guidance Process
-    * Err on the side of caution and have them ask you first
-    * Think through potential options, come up with recommendations, explain why you chose the recommendation
-
-#### Put it in Writing
-* Don't rely on Verbal Requests
-    * Always follow up in writing
-    * Don't rely on verbal task assignment because people naturally forget details
-    * On paper, your subordinate gets reference points to go back to and review
-* Use a Template
-    * Save time and be consistent with future task assignments
-    * Serves as a checklist
-
-## After Delegation
-#### Check In
-* Do not Disappear
-    * Check in with your employee, especially in the early stages
-* Avoid micromanaging
-
-#### Give Meaningful Feedback
-* Share 2 types of feedback
-    * What went well - positive feedback
-    * What can be Improved - areas of potential development
-* Allow for Mistakes
-    * Be patient and don't get too frustrated
-    * Focus on solving the problem
-    * Keep in mind that this is a process
-</details>
-
-<details>
-<summary>The Leader Within</summary>
-
-## Leadership in Today's Business World
-* Bearing - determines how you are seen by those you would influence
-* Courage - Moral and Physical
-* Decisiveness - Don't confuse with Inflexibility
-* Dependability - Those being led need leaders who are genuinely concerned for the welfare of those they are leading. They need role models
-* Endurance & Patience
-* Enthusiasm - More than Attitude
-* Initiative and Integrity
-* Judgment - Leaders exercise Sound Judgment
-* Sense of Justice - Set, articulate, model and hold everyone to the same measure
-* Knowledge - Know your Business
-* Loyalty - Must be given to you be the people you lead
-* Tact and Unselfishness
-
-## The Meaning of Leadership
-* Only "you" can define what leadership means in your life
-* Don't allow others to dictate your morals, values, and personal style
-* Organizational Leadership Involves
-    * Establishing a clear vision
-    * Sharing that vision with others so that they will follow willingly
-    * Providing the information, knowledge and methods to realize that vision
-    * Coordinating and balancing the conflicting interests of all members and stakeholders
-* A leader steps up in times of crisis and is able to think and act creatively in difficult situations.
-
-## Finding the Leader Within
-* Do you have a passion for a goal
-* A desire to put others in front of yourself
-* An attitude of team
-* A desire and ability to take action even in the face of adversity
-* Allowing others to define you will results in the inability to identify your true role in leadership
-* Be true to your Morals and Values
-* Passion, desire, attitude of team, ability to take action
-* Be the kind of leader that you would follow
-
-## Impact on Leadership Styles
-* A leader is more than a CEO, president, professional athlete
-* Leader influences others in a positive manner and makes a difference in the world and in their own lives
-* Best leaders learn from their failures
-    * Failure does not dictate ability to be a leader
-    * Don't let others define you
-
-## Building your Leadership Profile
-* What is your passion?
-* What are your personal goals and objectives?
-* Is stature/job title what you are reaching for?
-* Do you wish to "make a difference"?
-* Do you have the personal passion, will, desire to pursue any type of leadership role?
-* Think out of the box
-* Decide what Leadership means to you
-
-</details>
-
-<details>
-<summary>Public Speaking</summary>
-
-#### Introduction
-* Public Speaking is actually really intimate
-* There are people there, stare into their eyes, vulnerability and honesty is appreciated
-* A speech is an opportunity to put a couple of ideas into the spotlight
-
-#### Focus on 5 points
-* Dumb it down to 5 ideas. Then think of a story of each one.
-* If you can't flush out your ideas with ideas, visuals, stories, then your audience will lose you.
-* Walk the Room as if you Own the Room, Walk with Confidence
-* Open up, be exposed, vulnerable, honest
-* Walking around more gives you more time to think and slows you down
-* You have to rehearse on video
-</details>
-
-<details>
 <summary>Course Outline</summary>
 
 ## Introduction
@@ -765,19 +784,5 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 * Students who are feel more rewarded, feel good about themselves
 * Go back and polish your outline
 
-</details>
-
-## Customer Service
-
-<details>
-<summary>Brilliant Customer Service</summary>
-
-## Customer service first, everything else second.
-![customer-service](https://cl.ly/b60239939c82/Image%202019-02-27%20at%2012.57.46%20AM.png)
-![seven-questions](https://cl.ly/780e87570d44/Image%202019-02-27%20at%2012.58.24%20AM.png)
-![basic-questions](https://cl.ly/7d69245cc03e/Image%202019-02-27%20at%2012.58.57%20AM.png)
-![southwest-airlines](https://cl.ly/49130c1b9460/Image%202019-02-27%20at%201.00.53%20AM.png)
-## Bottom Line
-![bottom-line](https://cl.ly/bbc4448997d7/Image%202019-02-27%20at%201.03.06%20AM.png)
 </details>
 
