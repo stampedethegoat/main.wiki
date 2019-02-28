@@ -19,7 +19,4 @@
 ![combining-like-terms](https://cl.ly/d9a977b89542/Image%202019-02-28%20at%2011.04.29%20AM.png)
 ![factoring-numbers](https://cl.ly/6b14fccb2a75/Image%202019-02-28%20at%2011.07.59%20AM.png)
 
-#### Division by zero
-
-
 </details>
