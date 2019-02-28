@@ -10,15 +10,14 @@
 ![descartes](https://cl.ly/e735cb40b155/Image%202019-02-28%20at%203.14.50%20AM.png)
 * PEMDAS (Parenthesis, Exponents, Multiplication/Division, Addition/Subtraction)
 
-#### Writing algebraic expressions introduction
-
 #### Dependent & independent variables
+* y = 2x + 1
+* y is the dependent variable
+* x is the independent variable
 
 #### Combining like terms
-
-#### Introduction to equivalent algebraic expressions
-
-#### Interpreting linear expressions
+![combining-like-terms](https://cl.ly/d9a977b89542/Image%202019-02-28%20at%2011.04.29%20AM.png)
+![factoring-numbers](https://cl.ly/6b14fccb2a75/Image%202019-02-28%20at%2011.07.59%20AM.png)
 
 #### Division by zero
 
