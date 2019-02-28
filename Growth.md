@@ -4,7 +4,7 @@
 <summary></summary>
 -->
 
-## Persuadability
+## Persuadability & Public Speaking
 <details>
   <summary>Persuadability and Open-Mindedness</summary>
 
