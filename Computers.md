@@ -1,4 +1,4 @@
-### General Knowledge
+## General Knowledge
 *** 
 <details>
 <summary>Hardware</summary>
@@ -72,7 +72,7 @@
  
 </details>
 
-### Networking
+## Networking
 *** 
 <details>
   <summary>Overview</summary>
@@ -539,7 +539,7 @@
 ![process](https://cl.ly/49c19fb00c70/Image%202019-02-25%20at%204.44.54%20PM.png)
 </details>
 
-### Languages
+## Languages
 ***
 <details>
 <summary>Shell Scripting</summary>
