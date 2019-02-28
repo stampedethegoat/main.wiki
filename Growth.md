@@ -546,12 +546,87 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 <summary>Brilliant Customer Service</summary>
 
 ## Customer service first, everything else second.
+* You can never make a second first impression.
+* Treat the customers like human beings.
+* What the customer perceives is what is real.
+* Perception is all there is.
 ![customer-service](https://cl.ly/b60239939c82/Image%202019-02-27%20at%2012.57.46%20AM.png)
 ![seven-questions](https://cl.ly/780e87570d44/Image%202019-02-27%20at%2012.58.24%20AM.png)
 ![basic-questions](https://cl.ly/7d69245cc03e/Image%202019-02-27%20at%2012.58.57%20AM.png)
 ![southwest-airlines](https://cl.ly/49130c1b9460/Image%202019-02-27%20at%201.00.53%20AM.png)
+
 ## Bottom Line
 ![bottom-line](https://cl.ly/bbc4448997d7/Image%202019-02-27%20at%201.03.06%20AM.png)
+
+![perception](https://cl.ly/f67d5ba34f6a/Image%202019-02-28%20at%2012.52.44%20AM.png)
+![soften](https://cl.ly/9760cedf22ab/Image%202019-02-28%20at%2012.53.22%20AM.png)
+![communication-conundrum](https://cl.ly/1d526dbefd3a/Image%202019-02-28%20at%2012.54.56%20AM.png)
+![truth-of-transaction](https://cl.ly/504953653d48/Image%202019-02-28%20at%2012.55.28%20AM.png)
+![active-listening](https://cl.ly/0ba531efd0ed/Image%202019-02-28%20at%2012.55.59%20AM.png)
+![listening-techniques](https://cl.ly/7e1e6d5a64db/Image%202019-02-28%20at%2012.56.55%20AM.png)
+![listening-techniques-2](https://cl.ly/5719ecd7759a/Image%202019-02-28%20at%2012.57.28%20AM.png)
+
+## Emails
+![email](https://cl.ly/dcae099a4a1b/Image%202019-02-28%20at%201.03.01%20AM.png)
+![hierarchy-of-communication](https://cl.ly/8c029a95d9d3/Image%202019-02-28%20at%201.03.59%20AM.png)
+![tips-for-email](https://cl.ly/fe1eb605ae23/Image%202019-02-28%20at%201.05.38%20AM.png)
+
+## Dealing with Angry Customers
+![dissatisfied](https://cl.ly/d4b85f7a003a/Image%202019-02-28%20at%201.06.38%20AM.png)
+![why-customers-leave](https://cl.ly/d5836789fa6d/Image%202019-02-28%20at%201.07.25%20AM.png)
+![feedback](https://cl.ly/ebb2ffba9b8a/Image%202019-02-28%20at%201.07.45%20AM.png)
+![complaint-fixing](https://cl.ly/958a130e0b90/Image%202019-02-28%20at%201.09.28%20AM.png)
+![complaint-mode](https://cl.ly/822f1087263e/Image%202019-02-28%20at%201.10.36%20AM.png)
+![like](https://cl.ly/c4edae32a4c7/Image%202019-02-28%20at%201.11.05%20AM.png)
+![seek-feelings-first](https://cl.ly/20148c0e2e42/Image%202019-02-28%20at%201.12.42%20AM.png)
+![issue-focused-behavior](https://cl.ly/edebc1496ad4/Image%202019-02-28%20at%201.14.27%20AM.png)
+![positive-attitude](https://cl.ly/696311c99bfd/Image%202019-02-28%20at%201.16.27%20AM.png)
+
+## Strategy
+![ken-blanchard](https://cl.ly/565648e2438a/Image%202019-02-28%20at%201.17.43%20AM.png)
+![inverted-pyramid](https://cl.ly/751d250ca416/Image%202019-02-28%20at%201.19.22%20AM.png)
+
+</details>
+
+<details>
+<summary>Customer Service Soft Skills</summary>
+
+## Soft Skills Fundamentals
+* The thing you must understand is that your company's well being depends on your excellent customer service
+* Steps to Customer Service
+  * Respond
+  * Solve - Do this if you are confident in your ability to answer their questions
+  * Research - Tell the client you don't know and then do everything in your power to find out
+  * Escalate - Follow through by connecting the client with a colleague who knows (Document, document, document!)
+  * Follow up - Make sure a satifisfactory fix has been placed
+* Knowledgeable, satisfied, happy, polite, helpful, friendly, heard
+
+#### Plan your Day before it Plans you
+* No Emails in Bed
+* Keep an online calendar and share it
+* Keep an ongoing task list
+* Finish strong! Set yourself up the next day
+* Look good, feel good!
+
+#### Platinum Rule
+* Do unto others as they would have done unto them.
+* Listen like an introvert, act like an extrovert.
+
+## Dealing with Customers
+* Mute is your friend
+* Give yourself a break
+* Don't be afraid to ask for help
+* Sell to the client, not to yourself
+* Follow up, follow through, document, document, document!
+* Nothing exists until it is written down. Share your notes!
+* Documentation creates a path.
+
+#### Conclusion
+* Be an Industry Expert
+* Reviews are a good thing
+* Leave work at work
+* If all else fails, take a walk!
+
 </details>
 
 ## Other
@@ -785,4 +860,5 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 * Go back and polish your outline
 
 </details>
+
 
