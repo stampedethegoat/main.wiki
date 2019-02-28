@@ -1,5 +1,5 @@
 ## General Knowledge
-*** 
+
 <details>
 <summary>Hardware</summary>
 ## Hardware
@@ -73,7 +73,7 @@
 </details>
 
 ## Networking
-*** 
+
 <details>
   <summary>Overview</summary>
   
@@ -540,7 +540,7 @@
 </details>
 
 ## Languages
-***
+
 <details>
 <summary>Shell Scripting</summary>
 
