@@ -19,4 +19,12 @@
 ![combining-like-terms](https://cl.ly/d9a977b89542/Image%202019-02-28%20at%2011.04.29%20AM.png)
 ![factoring-numbers](https://cl.ly/6b14fccb2a75/Image%202019-02-28%20at%2011.07.59%20AM.png)
 
+#### 0, 1 and infinite solutions
+* If you get an inequality like 1 == 2, then there are 0 solutions
+* If x = any number, there is 1 solution
+* If x = x, there is an infinite number of solutions
+
+#### Solving for 4 consecutive numbers
+![solving-for-4-consecutive-numbers](https://cl.ly/d41b44709823/Image%202019-02-28%20at%207.56.59%20PM.png)
+![sum-for-integers](https://cl.ly/4d74886785a7/Image%202019-02-28%20at%207.58.51%20PM.png)
 </details>
