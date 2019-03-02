@@ -798,3 +798,17 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 
 </details>
 
+<details>
+<summary>Python</summary>
+
+</details>
+
+<details>
+<summary>Golang</summary>
+
+</details>
+
+<details>
+<summary>Javascript</summary>
+
+</details>
