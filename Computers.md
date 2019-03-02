@@ -544,9 +544,6 @@
 <details>
 <summary>Shell Scripting</summary>
 
-<details>
-  <summary>Variables</summary>
-
 ## Variable Usage
 
 ``` sh
@@ -562,11 +559,6 @@ echo {$ABC}456
 * Can only be accessed within the function
 * Only functions can have local variables
 * Best practice to keep variables local in functions
-
-</details>
-
-<details>
-  <summary>If/Case Statements</summary>
 
 ## If Statements
 
@@ -595,11 +587,6 @@ case "$A" in
     ;;
 esac
 ```
-</details>
-
-
-<details>
-  <summary>Functions</summary>
 
 ## Functions
 
@@ -635,10 +622,6 @@ Note: if you don't want $1..$N to be in $@, simply use the shift command
 
 $?: "contains the return code of the previously executed command"
 ```
-</details>
-
-<details>
-  <summary>Loops</summary>
 
 ## For Loop
 
@@ -679,10 +662,6 @@ do
   esac
 done
 ```
-</details>
-
-<details>
-  <summary>Accepting User Input</summary>
 
 ## Accepting User Input (STDIN)
 
@@ -713,10 +692,6 @@ do
   echo "abc: ${LINE}
 done
 ```
-</details>
-
-<details>
-  <summary>Test Operators & Status Codes</summary>
 
 ## Tests
 
@@ -754,11 +729,6 @@ done
 * A && B -- execute B only if A is TRUE
 * A || B -- execute B only if A is not TRUE
 
-</details>
-
-<details>
-  <summary>Wildcards</summary>
-
 ## Wildcards
 * \* - matches 0+ characters `a*.txt` ==> `abcdef.txt`
 * ? - matches 1 character `a?.txt` ==> `ab.txt`
@@ -775,10 +745,6 @@ done
 * [[:alnum:]] - a-z A-Z 0-9 
 * [[:space:]] - \n \t \s
 ```
-</details>
-
-<details>
-  <summary>Logging & Debugging</summary>
 
 ## Logging
 * Logs are the who, what, when, where, and why.
@@ -813,10 +779,6 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 * Controls what is displayed before a line when using the `-x` option
 * The default value is `+`
 * Variables: `$BASH_SOURCE`, `$LINENO`, `$FUNCNAME[n]`
-</details>
-
-<details>
-  <summary>Other</summary>
 
 ## Ping
 * `-c COUNT` 
@@ -834,5 +796,5 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 * Use shell scripts to automate repetitive work
 * Shell scripts can be shortcuts -- you don't have to remember everything.
 
-  </details>
 </details>
+
