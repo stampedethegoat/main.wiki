@@ -629,6 +629,22 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 
 </details>
 
+<details>
+<summary>Customer Service Micro Learn</summary>
+
+## Handling Complaints
+![listen](https://cl.ly/3859c140f387/Image%202019-03-02%20at%202.58.58%20AM.png)
+![what-we-should-do](https://cl.ly/163746795aea/Image%202019-03-02%20at%202.59.31%20AM.png)
+![summary](https://cl.ly/94e0b886255d/Image%202019-03-02%20at%203.00.45%20AM.png)
+
+## Email Etiquette
+![email](https://cl.ly/6696c05f5697/Image%202019-03-02%20at%203.03.46%20AM.png)
+
+## Know your Customer
+![glad](https://cl.ly/fb0a4ba0b2c5/Image%202019-03-02%20at%203.08.53%20AM.png)
+
+</details>
+
 ## Other
 
 <details>
