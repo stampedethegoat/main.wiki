@@ -1,3 +1,43 @@
+<details>
+<summary>Theory</summary>
+
+## Intervals
+
+![minor-3rd](https://cl.ly/80282edbb0af/Image%202019-03-02%20at%201.50.20%20AM.png)
+![major-3rd](https://cl.ly/de8e5aa0062f/Image%202019-03-02%20at%201.50.36%20AM.png)
+![perfect-4th](https://cl.ly/884108ff8f0c/Image%202019-03-02%20at%201.50.56%20AM.png)
+![tritone](https://cl.ly/59b1c9fa76e5/Image%202019-03-02%20at%201.52.00%20AM.png)
+![perfect-5th](https://cl.ly/c57f8e8e5795/Image%202019-03-02%20at%201.52.18%20AM.png)
+![minor-6th](https://cl.ly/45c74e449f08/Image%202019-03-02%20at%201.52.33%20AM.png)
+![major-6th](https://cl.ly/6b466b372ea9/Image%202019-03-02%20at%201.52.44%20AM.png)
+![minor-7th](https://cl.ly/dabef1aaa819/Image%202019-03-02%20at%201.52.55%20AM.png)
+![major-7th](https://cl.ly/03271aea59a8/Image%202019-03-02%20at%201.53.05%20AM.png)
+![octave](https://cl.ly/06374ba72a32/Image%202019-03-02%20at%201.53.21%20AM.png)
+
+## Major Scale
+![major-scale](https://cl.ly/afe0fded151a/Image%202019-03-02%20at%201.55.29%20AM.png)
+
+## Natural Minor Scale
+![natural-minor-1](https://cl.ly/e75a3e370bec/Image%202019-03-02%20at%201.57.06%20AM.png)
+![natural-minor-2](https://cl.ly/198a149b7226/Image%202019-03-02%20at%201.58.08%20AM.png)
+![natural-minor-formula](https://cl.ly/83a4af93096a/Image%202019-03-02%20at%201.58.31%20AM.png)
+
+## Major & Minor Chords
+![major-chord-formula](https://cl.ly/84f2dce1f0be/Image%202019-03-02%20at%202.01.26%20AM.png)
+![minor-chord-formula](https://cl.ly/d3a11a0d74ae/Image%202019-03-02%20at%202.01.56%20AM.png)
+
+## Diminished & Augmented Chords
+![diminished-formula](https://cl.ly/4406851b7010/Image%202019-03-02%20at%202.02.56%20AM.png)
+![augmented-formula](https://cl.ly/47c867b7782b/Image%202019-03-02%20at%202.03.50%20AM.png)
+
+## Chord Progressions
+![chord-progression-1](https://cl.ly/0d328d6ea857/Image%202019-03-02%20at%202.30.04%20AM.png)
+
+</details>
+
+<details>
+<summary>Chords/Tabs</summary
+
 [Breakeven](https://tabs.ultimate-guitar.com/tab/the_script/breakeven_chords_733647)        
 [Let it go](https://tabs.ultimate-guitar.com/tab/james_bay/let_it_go_chords_1680532)  
 [Latch](https://tabs.ultimate-guitar.com/tab/sam_smith/latch_chords_1490513)  
@@ -55,3 +95,5 @@
 
 [This I promise you](https://tabs.ultimate-guitar.com/tab/nsync/this_i_promise_you_chords_6741)  
 [Take a Bow](https://tabs.ultimate-guitar.com/tab/rihanna/take_a_bow_chords_661479)
+
+</details>
