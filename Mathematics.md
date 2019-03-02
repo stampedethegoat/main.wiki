@@ -27,4 +27,13 @@
 #### Solving for 4 consecutive numbers
 ![solving-for-4-consecutive-numbers](https://cl.ly/d41b44709823/Image%202019-02-28%20at%207.56.59%20PM.png)
 ![sum-for-integers](https://cl.ly/4d74886785a7/Image%202019-02-28%20at%207.58.51%20PM.png)
+
+#### Solving Inequalities
+* Whenever you multiply or divide by a negative number, you SWAP the < to > and vice versa.
+
+#### Rate Conversions
+* When you want to convert rates, multiply by 1.
+* An example would be 1 === 1km / 1000m === 1000m / 1km
+
 </details>
+
