@@ -818,3 +818,14 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 <details>
 <summary>Github</summary>
 
+</details>
+
+<details>
+<summary>Docker</summary>
+
+</details>
+
+<details>
+<summary>Kubernetes</summary>
+
+</details>
