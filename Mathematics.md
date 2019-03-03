@@ -35,5 +35,11 @@
 * When you want to convert rates, multiply by 1.
 * An example would be 1 === 1km / 1000m === 1000m / 1km
 
+#### Slope & Intercepts
+![intercepts](https://cl.ly/747befd5e647/Image%202019-03-02%20at%2011.27.23%20PM.png)
+![slope](https://cl.ly/1588087a0a08/Image%202019-03-02%20at%2011.37.08%20PM.png)
+![3-forms-of-linear-equations](https://cl.ly/838456f2d83f/Image%202019-03-03%20at%2012.15.13%20AM.png)
+
 </details>
+
 
