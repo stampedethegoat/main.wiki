@@ -40,6 +40,14 @@
 ![slope](https://cl.ly/1588087a0a08/Image%202019-03-02%20at%2011.37.08%20PM.png)
 ![3-forms-of-linear-equations](https://cl.ly/838456f2d83f/Image%202019-03-03%20at%2012.15.13%20AM.png)
 
+## Functions
+
+#### Interval Notation
+![interval-notation](https://cl.ly/769d5aaa14fe/Image%202019-03-03%20at%208.29.12%20PM.png)
+* Domain relates to the x axis, Range relates to the y axis
+![domain](https://cl.ly/494c29629162/Image%202019-03-03%20at%208.34.07%20PM.png)
+![range](https://cl.ly/492dff5808da/Image%202019-03-03%20at%208.35.42%20PM.png)
+
+
+
 </details>
-
-
