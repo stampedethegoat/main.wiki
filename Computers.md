@@ -821,11 +821,93 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 </details>
 
 <details>
-<summary>Docker</summary>
+<summary>Docker Basics</summary>
 
+## Overview
+* It can be difficult matching library dependencies, OS's across the development team, docker helps solve that problem.
+* `docker run <program> cat /etc/*release*`
+
+![overview](https://cl.ly/de68ea307d3a/Image%202019-03-03%20at%208.56.39%20PM.png)
+![container-vs-vm](https://cl.ly/1324d4f8d35c/Image%202019-03-03%20at%208.59.26%20PM.png)
+![container-vs-image](https://cl.ly/c6ee4370fb03/Image%202019-03-03%20at%209.00.54%20PM.png)
+
+## Docker Commands
+
+#### Run Containers
+`docker run <program>`
+![start-a-container](https://cl.ly/1d5c6c961e5e/Image%202019-03-03%20at%209.03.19%20PM.png)
+
+![start-with-tag](https://cl.ly/d5a905020760/Image%202019-03-03%20at%209.23.31%20PM.png)
+
+![attach-detach](https://cl.ly/3594b9529163/Image%202019-03-03%20at%209.24.30%20PM.png)
+
+![run-stdin](https://cl.ly/025f03de92e1/Image%202019-03-03%20at%209.25.26%20PM.png)
+
+![port-mapping](https://cl.ly/523f8620b4b0/Image%202019-03-03%20at%209.28.26%20PM.png)
+
+![volume-mapping](https://cl.ly/3dd53bdd99d8/Image%202019-03-03%20at%209.29.42%20PM.png)
+
+#### List, Stop, Remove Containers
+`docker ps`
+![list-containers](https://cl.ly/3104f0a0ce9b/Image%202019-03-03%20at%209.05.11%20PM.png)
+
+`docker stop`
+![stop-container](https://cl.ly/cb97bae34360/Image%202019-03-03%20at%209.06.05%20PM.png)
+
+`docker rm`
+![remove-container](https://cl.ly/d7479e2d954a/Image%202019-03-03%20at%209.06.40%20PM.png)
+
+#### Docker Images
+`docker images`
+![list-images](https://cl.ly/f7dbb93d070f/Image%202019-03-03%20at%209.07.04%20PM.png)
+![creating-an-image](https://cl.ly/0401935c4b19/Image%202019-03-04%20at%208.20.39%20PM.png)
+![dockerfile](https://cl.ly/040d231e0e4c/Image%202019-03-04%20at%208.21.48%20PM.png)
+![layered-architecture](https://cl.ly/f2744c1a379f/Image%202019-03-04%20at%208.22.32%20PM.png)
+![containerize-everything](https://cl.ly/a341464733d8/Image%202019-03-04%20at%208.23.40%20PM.png)
+
+`docker rmi <program>`
+![remove-images](https://cl.ly/a9ebc12ef559/Image%202019-03-03%20at%209.07.34%20PM.png)
+
+`docker pull <program>`
+![download-image](https://cl.ly/5838798b3bbd/Image%202019-03-03%20at%209.08.02%20PM.png)
+
+`docker exec <container_name> <command>`
+![execute-a-command](https://cl.ly/55f8d4d33b21/Image%202019-03-03%20at%209.09.28%20PM.png)
+
+#### Command vs Entrypoint
+* CMD parameters are replacable, it will run everytime, but will be replaced with additional **docker run** parameters.
+![command](https://cl.ly/cbe6cf5e74bc/Image%202019-03-04%20at%208.38.18%20PM.png)
+
+* ENTRYPOINT parameters are to be appended, any parameters that you add on `docker run`, will be **appended** onto the entrypoint, rather than replaced.
+
+![command-vs-](https://cl.ly/2ee7946c63bd/Image%202019-03-04%20at%208.42.43%20PM.png)
+
+#### Environment Variables
+![env-vars](https://cl.ly/a8eb33331a17/Image%202019-03-04%20at%208.44.38%20PM.png)
+![env-var-2](https://cl.ly/e49902f9e7ce/Image%202019-03-04%20at%208.45.19%20PM.png)
+
+#### Docker Compose
+* Instead of running `docker run <program>` individually, you can cluster them together using `docker compose`
+![docker-compose](https://cl.ly/df553f8aa552/Image%202019-03-04%20at%2010.14.44%20PM.png)
+![docker-compose-file](https://cl.ly/d32cb7f7a41e/Image%202019-03-04%20at%2010.17.37%20PM.png)
+
+#### Docker Swarm
+![docker-swarm](https://cl.ly/8b181371bde2/Image%202019-03-04%20at%2010.22.49%20PM.png)
+![deploy-services](https://cl.ly/34a223f627f8/Image%202019-03-04%20at%2010.23.28%20PM.png)
+
+#### Docker Networking
+![docker-networks](https://cl.ly/84deb850944f/Image%202019-03-04%20at%2010.28.00%20PM.png)
+![user-defined-networks](https://cl.ly/7920adc6a0d4/Image%202019-03-04%20at%2010.28.54%20PM.png)
+
+#### YAML
+![yaml](https://cl.ly/8f38f7cda962/Image%202019-03-04%20at%2010.31.29%20PM.png)
+![yaml-2](https://cl.ly/93a76252b52a/Image%202019-03-04%20at%2010.31.57%20PM.png)
+![yaml-3](https://cl.ly/a9c1e3914bb9/Image%202019-03-04%20at%2010.32.16%20PM.png)
+![yaml-4](https://cl.ly/6e8feb763b1d/Image%202019-03-04%20at%2010.32.55%20PM.png)
 </details>
 
 <details>
+
 <summary>Kubernetes</summary>
 
 </details>
