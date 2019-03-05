@@ -483,6 +483,40 @@ Your attention should be fluid and relaxed, not rigid or fixed.
  
 </details>
 
+<details>
+<summary>Manifesting your Best Life</summary>
+
+<!-- goes under leadership/management -->
+
+## Synchrodestiny
+![Synchronicity](https://cl.ly/017b5fc474e4/Image%202019-03-01%20at%207.01.06%20PM.png)jk:
+
+#### Elements of SynchroDestiny
+1. Events are orchestrated by an intention you have made, either consciously or unconsciously.
+
+2. These events have the ability to change and transform your entire life. They generate joyful fulfillment because they are significant to you, and they leave clues to the unity of your inner and outer worlds.
+
+3. Many events occur simultaneously – a seeming conspiracy of improbabilities.
+
+4. Everything has a meaning.
+
+5. When you become alert to the significance of events, you move into higher states of awareness.
+
+#### Set Powerful Intentions
+![events](https://cl.ly/02c4eb3f8391/Image%202019-03-01%20at%207.06.51%20PM.png)
+
+* Who Am I?
+* What do I want?
+* What is my Purpose?
+* What am I grateful for?
+
+#### Shift your Consciousness
+![Qualia](https://cl.ly/5682876d91b7/Image%202019-03-01%20at%207.19.04%20PM.png)
+![love-and-compassion](https://cl.ly/5eca32d02478/Image%202019-03-04%20at%2012.36.16%20AM.png)
+![toxicity](https://cl.ly/762bcd7b2732/Image%202019-03-04%20at%2012.43.22%20AM.png)
+![4-divine-emotions](https://cl.ly/127af9a38580/Image%202019-03-04%20at%2012.45.11%20AM.png)
+</details>
+
 ## Negotiating
 <details>
   <summary>Instant Negotiating Skills</summary>
