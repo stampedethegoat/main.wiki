@@ -120,3 +120,33 @@
 ![5-questions](https://cl.ly/e825f57ac29e/Image%202019-03-04%20at%2012.01.30%20AM.png)
 
 </details>
+
+<details>
+<summary>Learn how to Use Color</summary>
+
+## Adjectives of Color
+![hue](https://cl.ly/598ae99f181a/Image%202019-03-04%20at%207.54.02%20PM.png)
+![saturation](https://cl.ly/826f39cfc775/Image%202019-03-04%20at%207.54.21%20PM.png)
+![value](https://cl.ly/b44c63eedca4/Image%202019-03-04%20at%207.54.37%20PM.png)
+![temperature](https://cl.ly/e2aab878d6ed/Image%202019-03-04%20at%207.54.54%20PM.png)
+![tint](https://cl.ly/45a72fbdf5b7/Image%202019-03-04%20at%207.55.30%20PM.png)
+![shade](https://cl.ly/f61e4a06bb63/Image%202019-03-04%20at%207.55.48%20PM.png)
+![tone](https://cl.ly/c7ae450e039c/Image%202019-03-04%20at%207.56.01%20PM.png)
+
+## Colors
+![primary-colors](https://cl.ly/ea82c738ba0b/Image%202019-03-04%20at%207.56.53%20PM.png)
+![secondary-colors](https://cl.ly/5228e407d520/Image%202019-03-04%20at%207.57.17%20PM.png)
+![tertiary-colors](https://cl.ly/3ad2a3dbc8d4/Image%202019-03-04%20at%207.57.37%20PM.png)
+
+## Schemes
+![monochromatic-schemes](https://cl.ly/88688b844fbe/Image%202019-03-04%20at%207.59.37%20PM.png)
+![analogous-schemes](https://cl.ly/642b49ef224b/Image%202019-03-04%20at%208.00.41%20PM.png)
+![complementary-schemes](https://cl.ly/4525a9efc502/Image%202019-03-04%20at%208.01.22%20PM.png)
+![split-contemplementary-and-triadic-color](https://cl.ly/d7f7233dfb73/Image%202019-03-04%20at%208.03.00%20PM.png)
+
+## Blue
+![blue-color-schemes](https://cl.ly/0361b4f09378/Image%202019-03-04%20at%208.04.55%20PM.png)
+![color-psychology](https://cl.ly/089a33a04613/Image%202019-03-04%20at%208.09.16%20PM.png)
+![drama-colors](https://cl.ly/572cd6e80b43/Image%202019-03-04%20at%208.12.09%20PM.png)
+
+</details>
