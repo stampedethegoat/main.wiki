@@ -911,3 +911,26 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 <summary>Kubernetes</summary>
 
 </details>
+
+## Other 
+
+<details>
+<summary>Blockchain Fundamentals</summary>
+
+## Blockchain
+![what-is-blockchain](https://cl.ly/2e2e1b/Image%202019-03-06%20at%208.47.50%20PM.png)
+![blockchain-details](https://cl.ly/da9eb2/Image%202019-03-06%20at%208.48.36%20PM.png)
+![3-key-areas-of-blockchain](https://cl.ly/087993/Image%202019-03-06%20at%2010.08.55%20PM.png)
+![merkle-tree](https://cl.ly/c21948/Image%202019-03-06%20at%2010.17.40%20PM.png)
+
+## Bitcoin
+![role-of-a-bitcoin-miner](https://cl.ly/eec701/Image%202019-03-06%20at%209.06.58%20PM.png)
+![4-components-of-bitcoin](https://cl.ly/17824b/Image%202019-03-06%20at%2010.02.27%20PM.png)
+![bitcoin-lifecycle](https://cl.ly/995013/Image%202019-03-06%20at%2010.03.59%20PM.png)
+![bitcoin-peer-to-peer](https://cl.ly/5ae8b7/Image%202019-03-06%20at%2010.07.48%20PM.png)
+
+## Cryptocurrency & Smart Contracts
+![crypto](https://cl.ly/b2b390/Image%202019-03-06%20at%2010.09.29%20PM.png)
+![smart-contract](https://cl.ly/9b9c5d/Image%202019-03-06%20at%2010.11.11%20PM.png)
+
+</details>
