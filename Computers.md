@@ -542,6 +542,22 @@
 ## Languages
 
 <details>
+<summary>Python</summary>
+
+</details>
+
+<details>
+<summary>Golang</summary>
+
+</details>
+
+<details>
+<summary>Javascript</summary>
+
+</details>
+
+## DevOps
+<details>
 <summary>Shell Scripting</summary>
 
 ## Variable Usage
@@ -799,29 +815,7 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 </details>
 
 <details>
-<summary>Python</summary>
-
-</details>
-
-<details>
-<summary>Golang</summary>
-
-</details>
-
-<details>
-<summary>Javascript</summary>
-
-</details>
-
-## Tools
-
-<details>
-<summary>Github</summary>
-
-</details>
-
-<details>
-<summary>Docker Basics</summary>
+<summary>Docker</summary>
 
 ## Overview
 * It can be difficult matching library dependencies, OS's across the development team, docker helps solve that problem.
@@ -909,6 +903,165 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 <details>
 
 <summary>Kubernetes</summary>
+
+</details>
+
+<details>
+<summary>Amazon Web Services (AWS)</summary>
+
+## Introduction
+![module-layout](https://cl.ly/a54f85/Image%202019-03-12%20at%201.53.26%20PM.png)
+![aws](https://cl.ly/6d31c9/Image%202019-03-12%20at%201.56.00%20PM.png)
+![six-advantages](https://cl.ly/45eeef/Image%202019-03-12%20at%202.02.22%20PM.png)
+![aws-core-infrastructures](https://cl.ly/97b50a/Image%202019-03-12%20at%202.03.46%20PM.png)
+![aws-cloud-computing](https://cl.ly/bf5a71/Image%202019-03-12%20at%202.04.05%20PM.png)
+![aws-foundation-services](https://cl.ly/64db6b/Image%202019-03-12%20at%202.04.23%20PM.png)
+![aws-platform-services](https://cl.ly/abdc5d/Image%202019-03-12%20at%202.04.39%20PM.png)
+![global-infrastructure](https://cl.ly/feb726/Image%202019-03-12%20at%202.57.23%20PM.png)
+
+## AWS Foundational Services
+
+#### EC2
+![aws-ec2](https://cl.ly/921b5c/Image%202019-03-13%20at%209.33.49%20AM.png)
+![ec2-facts](https://cl.ly/6be661/Image%202019-03-13%20at%209.34.07%20AM.png)
+![launch-ec2](https://cl.ly/07ca96/Image%202019-03-13%20at%209.34.21%20AM.png)
+![ec2-storage](https://cl.ly/18ff7e/Image%202019-03-13%20at%209.56.07%20AM.png)
+![reboot-stop-terminate](https://cl.ly/6256f0/Image%202019-03-13%20at%209.56.26%20AM.png)
+
+#### AMI
+![ami-types](https://cl.ly/2ae65b/Image%202019-03-13%20at%209.36.40%20AM.png)
+![ami-details](https://cl.ly/f9f2f9/Image%202019-03-13%20at%209.34.59%20AM.png)
+![instances-ami](https://cl.ly/dcb228/Image%202019-03-13%20at%209.35.26%20AM.png)
+![instance-lifecycle](https://cl.ly/70a08d/Image%202019-03-13%20at%209.36.53%20AM.png)
+![diagram](https://cl.ly/8ea00d/Image%202019-03-13%20at%209.35.43%20AM.png)
+
+#### Instance Store & EBS
+![stores-vs-ebs](https://cl.ly/ba8dbf/Image%202019-03-13%20at%209.36.16%20AM.png)
+![aws-marketplace](https://cl.ly/9bc827/Image%202019-03-13%20at%209.37.27%20AM.png)
+
+#### Choosing EC2 Instance
+![choosing-ec2](https://cl.ly/5eed63/Image%202019-03-13%20at%209.37.52%20AM.png)
+![ec2-instance](https://cl.ly/8a406b/Image%202019-03-13%20at%209.38.16%20AM.png)
+![processor-tech](https://cl.ly/12e3b4/Image%202019-03-13%20at%209.38.51%20AM.png)
+![generation-instances](https://cl.ly/a90760/Image%202019-03-13%20at%209.39.07%20AM.png)
+![ec2-purchasing-options](https://cl.ly/790a99/Image%202019-03-13%20at%209.41.07%20AM.png)
+
+#### Instance Metadata
+![metdata](https://cl.ly/adcc97/Image%202019-03-13%20at%209.39.42%20AM.png)
+![retrieving-metadata](https://cl.ly/42daf2/Image%202019-03-13%20at%209.40.02%20AM.png)
+![adding-user-data](https://cl.ly/071ac8/Image%202019-03-13%20at%209.40.17%20AM.png)
+![userdata-example](https://cl.ly/3cf7c0/Image%202019-03-13%20at%209.40.40%20AM.png)
+
+## AWS S3 (Simple Storage Service)
+![aws-s3](https://cl.ly/518cf3/Image%202019-03-13%20at%209.44.18%20AM.png)
+![facts](https://cl.ly/317248/Image%202019-03-13%20at%209.44.27%20AM.png)
+![common-use-scenarios](https://cl.ly/aaf0d0/Image%202019-03-13%20at%209.44.52%20AM.png)
+![aws-s3-pricing](https://cl.ly/91c02b/Image%202019-03-13%20at%209.45.10%20AM.png)
+![aws-s3-concepts](https://cl.ly/ba9c12/Image%202019-03-13%20at%209.45.29%20AM.png)
+![s3-buckets](https://cl.ly/8cbc2c/Image%202019-03-13%20at%209.45.45%20AM.png)
+![object-keys](https://cl.ly/fdb252/Image%202019-03-13%20at%209.46.03%20AM.png)
+![s3-security](https://cl.ly/75507f/Image%202019-03-13%20at%209.46.19%20AM.png)
+![s3-versioning](https://cl.ly/862440/Image%202019-03-13%20at%209.46.47%20AM.png)
+![s3-classes](https://cl.ly/ebb08f/Image%202019-03-13%20at%209.47.03%20AM.png)
+![s3-lifecycle](https://cl.ly/a191fe/Image%202019-03-13%20at%209.47.25%20AM.png)
+![s3-glacier](https://cl.ly/632ed6/Image%202019-03-13%20at%209.47.46%20AM.png)
+![soundcloud-case-study](https://cl.ly/eefc79/Image%202019-03-13%20at%209.48.06%20AM.png)
+
+## AWS EBS (Elastic Block Store)
+![ebs](https://cl.ly/47638f/Image%202019-03-13%20at%209.53.42%20AM.png)
+![ebs-lifecycle](https://cl.ly/23e54f/Image%202019-03-13%20at%209.54.07%20AM.png)
+![ebs-facts](https://cl.ly/302ff2/Image%202019-03-13%20at%209.54.20%20AM.png)
+![ebs-use-case](https://cl.ly/915a51/Image%202019-03-13%20at%209.54.39%20AM.png)
+![ebs-pricing](https://cl.ly/6803e0/Image%202019-03-13%20at%209.55.00%20AM.png)
+![ebs-scope](https://cl.ly/51922e/Image%202019-03-13%20at%209.55.13%20AM.png)
+![ebs-vs-s3](https://cl.ly/96d43b/Image%202019-03-13%20at%209.55.35%20AM.png)
+
+## AWS Networking
+![aws-vpc](https://cl.ly/327645/Image%202019-03-13%20at%209.57.02%20AM.png)
+![vpcs-subnets](https://cl.ly/ef5bd9/Image%202019-03-13%20at%209.57.15%20AM.png)
+![vpc-example](https://cl.ly/08006c/Image%202019-03-13%20at%209.57.31%20AM.png)
+![vpc-security](https://cl.ly/03b628/Image%202019-03-13%20at%209.57.50%20AM.png)
+![vpn-connections](https://cl.ly/be76b6/Image%202019-03-13%20at%209.58.03%20AM.png)
+
+## AWS Security
+![shared-responsibility](https://cl.ly/42043a/Image%202019-03-13%20at%2010.07.05%20AM.png)
+![physical-security](https://cl.ly/ec5a3d/Image%202019-03-13%20at%2010.07.41%20AM.png)
+![hardware-software-network](https://cl.ly/11f9c1/Image%202019-03-13%20at%2010.08.10%20AM.png)
+![aws-security-credentials](https://cl.ly/b0c0e7/Image%202019-03-13%20at%2010.08.32%20AM.png)
+![ssl-tls](https://cl.ly/1df936/Image%202019-03-13%20at%2010.08.49%20AM.png)
+![security-groups](https://cl.ly/2cce9a/Image%202019-03-13%20at%2010.09.13%20AM.png)
+![vpc](https://cl.ly/d64a8d/Image%202019-03-13%20at%2010.09.34%20AM.png)
+
+#### IAM Policy
+![iam](https://cl.ly/c1a534/Image%202019-03-13%20at%2010.09.51%20AM.png)
+![iam-auth](https://cl.ly/e72da0/Image%202019-03-13%20at%2010.10.05%20AM.png)
+![authentication](https://cl.ly/e45903/Image%202019-03-13%20at%2010.10.25%20AM.png)
+![iam-groups](https://cl.ly/ca7052/Image%202019-03-13%20at%2010.10.40%20AM.png)
+![iam-policy](https://cl.ly/086e8c/Image%202019-03-13%20at%2010.10.55%20AM.png)
+![example-iam-policy](https://cl.ly/a10400/Image%202019-03-13%20at%2010.11.11%20AM.png)
+![iam-policy-assignment](https://cl.ly/878214/Image%202019-03-13%20at%2010.11.57%20AM.png)
+![application-access](https://cl.ly/46f230/Image%202019-03-13%20at%2010.12.19%20AM.png)
+![example-environment](https://cl.ly/d4c333/Image%202019-03-13%20at%2010.12.41%20AM.png)
+![assume-role](https://cl.ly/d5ecb7/Image%202019-03-13%20at%2010.13.13%20AM.png)
+![temporary-credentials](https://cl.ly/25003e/Image%202019-03-13%20at%2010.13.42%20AM.png)
+![best-practices](https://cl.ly/adab91/Image%202019-03-13%20at%2010.14.43%20AM.png)
+![best-practices-2](https://cl.ly/c6b30e/Image%202019-03-13%20at%2010.15.02%20AM.png)
+![aws-resource-based-policies](https://cl.ly/c5fc50/Image%202019-03-13%20at%2010.15.20%20AM.png)
+
+## AWS Database
+![data-storage-considerations](https://cl.ly/29aa6d/Image%202019-03-13%20at%2010.16.34%20AM.png)
+![sql-vs-nosql](https://cl.ly/34c253/Image%202019-03-13%20at%2010.17.09%20AM.png)
+![aws-managed-database-services](https://cl.ly/885937/Image%202019-03-13%20at%2010.17.23%20AM.png)
+![aws-rds](https://cl.ly/7801c1/Image%202019-03-13%20at%2010.17.52%20AM.png)
+![aws-rds-2](https://cl.ly/e6c575/Image%202019-03-13%20at%2010.18.08%20AM.png)
+![db-instances](https://cl.ly/e35e89/Image%202019-03-13%20at%2010.18.28%20AM.png)
+![aws-rds-backup](https://cl.ly/a2cf4d/Image%202019-03-13%20at%2010.18.50%20AM.png)
+![rds-cross-region-backup](https://cl.ly/b45c7e/Image%202019-03-13%20at%2010.19.09%20AM.png)
+![rds-security](https://cl.ly/7c9b89/Image%202019-03-13%20at%2010.19.27%20AM.png)
+![rds-security-2](https://cl.ly/7486c8/Image%202019-03-13%20at%2010.19.46%20AM.png)
+![rds-architecture](https://cl.ly/217197/Image%202019-03-13%20at%2010.20.03%20AM.png)
+![rds-architecture-2](https://cl.ly/cc39e5/Image%202019-03-13%20at%2010.21.03%20AM.png)
+![multi-az-rds-deployment](https://cl.ly/792647/Image%202019-03-13%20at%2010.20.32%20AM.png)
+![db-parameters-option-groups](https://cl.ly/79d7ac/Image%202019-03-13%20at%2010.21.37%20AM.png)
+![rds-best-practices](https://cl.ly/a996a1/Image%202019-03-13%20at%2010.22.02%20AM.png)
+![rds-best-practices-2](https://cl.ly/a87567/Image%202019-03-13%20at%2010.22.29%20AM.png)
+![aws-dynamo-db](https://cl.ly/a12166/Image%202019-03-13%20at%2010.22.48%20AM.png)
+![dynamo-db-data-model](https://cl.ly/258856/Image%202019-03-13%20at%2010.23.10%20AM.png)
+![dynamo-db-primary-keys](https://cl.ly/860d05/Image%202019-03-13%20at%2010.23.38%20AM.png)
+![dynamo-db-secondary-keys](https://cl.ly/62fa02/Image%202019-03-13%20at%2010.24.03%20AM.png)
+![provisioned-throughput](https://cl.ly/403a9c/Image%202019-03-13%20at%2010.24.30%20AM.png)
+![supported-operations-query](https://cl.ly/c6ec88/Image%202019-03-13%20at%2010.24.50%20AM.png)
+![supported-operations-scan](https://cl.ly/cc2aef/Image%202019-03-13%20at%2010.25.24%20AM.png)
+![rds-vs-dynamo](https://cl.ly/ad545d/Image%202019-03-13%20at%2010.25.45%20AM.png)
+![database-considerations](https://cl.ly/b5f154/Image%202019-03-13%20at%2010.26.00%20AM.png)
+
+## AWS Elasticity and Management Tools
+![triad](https://cl.ly/3822e4/Image%202019-03-13%20at%2010.27.53%20AM.png)
+![autoscaling](https://cl.ly/0fca23/Image%202019-03-13%20at%2010.28.16%20AM.png)
+![autoscaling-benefits](https://cl.ly/11e07e/Image%202019-03-13%20at%2010.28.36%20AM.png)
+![autoscaling-core-concepts](https://cl.ly/054a30/Image%202019-03-13%20at%2010.28.58%20AM.png)
+![launch-configuration](https://cl.ly/7ebf8b/Image%202019-03-13%20at%2010.29.21%20AM.png)
+![autoscaling-groups](https://cl.ly/515a47/Image%202019-03-13%20at%2010.29.50%20AM.png)
+![autoscaling-lifecycle](https://cl.ly/fb327c/Image%202019-03-13%20at%2010.30.11%20AM.png)
+![elastic-load-balancing](https://cl.ly/669703/Image%202019-03-13%20at%2010.30.35%20AM.png)
+![elb-how-it-works](https://cl.ly/d36d05/Image%202019-03-13%20at%2010.31.08%20AM.png)
+![elb-example](https://cl.ly/39b399/Image%202019-03-13%20at%2010.31.23%20AM.png)
+![elb-types](https://cl.ly/330f10/Image%202019-03-13%20at%2010.31.41%20AM.png)
+![aws-cloudwatch](https://cl.ly/4651e4/Image%202019-03-13%20at%2010.31.59%20AM.png)
+![aws-cloudwatch-facts](https://cl.ly/f586f0/Image%202019-03-13%20at%2010.32.13%20AM.png)
+![aws-cloudwatch-architecture](https://cl.ly/856349/Image%202019-03-13%20at%2010.32.36%20AM.png)
+![aws-trusted-advisor](https://cl.ly/f25867/Image%202019-03-13%20at%2010.33.18%20AM.png)
+![trusted-advisor-cost-optimization](https://cl.ly/d0f09c/Image%202019-03-13%20at%2010.33.41%20AM.png)
+![trusted-advisor-security](https://cl.ly/a853d5/Image%202019-03-13%20at%2010.34.09%20AM.png)
+![trusted-advisor-fault-tolerance](https://cl.ly/e600bd/Image%202019-03-13%20at%2010.34.37%20AM.png)
+![trusted-advisor-performance](https://cl.ly/dd6dad/Image%202019-03-13%20at%2010.35.08%20AM.png)
+
+</details>
+
+## Tools
+
+<details>
+<summary>Github</summary>
 
 </details>
 
