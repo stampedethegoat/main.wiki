@@ -543,6 +543,7 @@
 
 <details>
 <summary>Python</summary>
+
 ![python2-vs-python3](https://cl.ly/816813/Image%202019-03-14%20at%206.23.42%20PM.png)
 
 ## Variables and Strings
