@@ -569,7 +569,6 @@
 
 ## Lists
 ![list-definition](https://cl.ly/2aadc4/Image%202019-03-16%20at%2010.49.02%20AM.png)
-![lists](https://cl.ly/babab6/Image%202019-03-16%20at%2010.49.52%20AM.png)
 ![finding-an-item-in-list](https://cl.ly/f791bd/Image%202019-03-16%20at%2010.51.53%20AM.png)
 ![sort-lists](https://cl.ly/59ccec/Image%202019-03-16%20at%2010.53.40%20AM.png)
 ![slices](https://cl.ly/549937/Image%202019-03-16%20at%2010.49.34%20AM.png)
