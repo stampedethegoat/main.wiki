@@ -543,6 +543,71 @@
 
 <details>
 <summary>Python</summary>
+![python2-vs-python3](https://cl.ly/816813/Image%202019-03-14%20at%206.23.42%20PM.png)
+
+## Variables and Strings
+![variables](https://cl.ly/29def7/Image%202019-03-16%20at%209.30.48%20AM.png)
+![variables-2](https://cl.ly/168ae1/Image%202019-03-16%20at%209.31.25%20AM.png)
+![indexing](https://cl.ly/e8b4fe/Image%202019-03-16%20at%2010.34.40%20AM.png)
+![function](https://cl.ly/bb40e9/Image%202019-03-16%20at%2010.35.02%20AM.png)
+![basic-oop](https://cl.ly/536225/Image%202019-03-16%20at%2010.35.30%20AM.png)
+![formatting](https://cl.ly/1422b7/Image%202019-03-16%20at%2010.36.42%20AM.png)
+![formatting-2](https://cl.ly/e357a5/Image%202019-03-16%20at%2010.36.55%20AM.png)
+![formatting-3](https://cl.ly/c7c8a7/Image%202019-03-16%20at%2010.37.36%20AM.png)
+![formatting-4](https://cl.ly/f6d80e/Image%202019-03-16%20at%2010.38.18%20AM.png)
+![formatting-strings-alignment](https://cl.ly/aaf202/Image%202019-03-16%20at%2010.37.52%20AM.png)
+![formatting-number](https://cl.ly/df2d4e/Image%202019-03-16%20at%2010.38.30%20AM.png)
+![getting-user-input](https://cl.ly/ce1cbb/Image%202019-03-16%20at%2010.38.53%20AM.png)
+![user-input](https://cl.ly/be8687/Image%202019-03-16%20at%2010.39.08%20AM.png)
+![string-built-in-functions](https://cl.ly/3ddba6/Image%202019-03-16%20at%2010.39.27%20AM.png)
+
+## If Statements & Functions
+![if-statement](https://cl.ly/369d6c/Image%202019-03-16%20at%2010.44.59%20AM.png)
+![functions](https://cl.ly/2fde44/Image%202019-03-16%20at%2010.47.27%20AM.png)
+![function-summary](https://cl.ly/330b14/Image%202019-03-16%20at%2010.47.50%20AM.png)
+
+## Lists
+![list-definition](https://cl.ly/2aadc4/Image%202019-03-16%20at%2010.49.02%20AM.png)
+![lists](https://cl.ly/babab6/Image%202019-03-16%20at%2010.49.52%20AM.png)
+![finding-an-item-in-list](https://cl.ly/f791bd/Image%202019-03-16%20at%2010.51.53%20AM.png)
+![sort-lists](https://cl.ly/59ccec/Image%202019-03-16%20at%2010.53.40%20AM.png)
+![slices](https://cl.ly/549937/Image%202019-03-16%20at%2010.49.34%20AM.png)
+
+## Dictionaries
+![dictionary](https://cl.ly/1be90c/Image%202019-03-17%20at%2012.29.38%20AM.png)
+![dictionary-loop](https://cl.ly/8241f4/Image%202019-03-17%20at%2012.30.33%20AM.png)
+![dictionary-loop-2](https://cl.ly/f41728/Image%202019-03-17%20at%2012.30.59%20AM.png)
+
+## Tuples
+![tuple](https://cl.ly/cdb022/Image%202019-03-17%20at%2012.33.06%20AM.png)
+![list-tuple](https://cl.ly/9b9482/Image%202019-03-17%20at%2012.33.39%20AM.png)
+![assigning-multiple-variables](https://cl.ly/a1153a/Image%202019-03-17%20at%2012.34.48%20AM.png)
+
+## Exception Handling
+![exception-handling](https://cl.ly/524311/Image%202019-03-16%20at%2010.52.20%20AM.png)
+
+## Loops
+![for-loops](https://cl.ly/2003be/Image%202019-03-16%20at%2010.52.48%20AM.png)
+![while-loops](https://cl.ly/2440c1/Image%202019-03-16%20at%2010.53.15%20AM.png)
+![range-loop](https://cl.ly/aece67/Image%202019-03-16%20at%2010.57.06%20AM.png)
+![range-loop-2](https://cl.ly/7ef4a5/Image%202019-03-16%20at%2010.57.27%20AM.png)
+
+## Stdin Stdout
+![input-output](https://cl.ly/3e9ebf/Image%202019-03-17%20at%2012.36.48%20AM.png)
+![file-input-output](https://cl.ly/f655ad/Image%202019-03-17%20at%2012.37.22%20AM.png)
+![stream-object](https://cl.ly/b4e7a8/Image%202019-03-17%20at%2012.38.58%20AM.png)
+![file-position](https://cl.ly/d5094f/Image%202019-03-17%20at%2012.39.15%20AM.png)
+![automatically-close-file](https://cl.ly/ed6448/Image%202019-03-17%20at%2012.40.17%20AM.png)
+![file-modes](https://cl.ly/19b39a/Image%202019-03-17%20at%2012.40.40%20AM.png)
+![file-modes-2](https://cl.ly/d4d308/Image%202019-03-17%20at%2012.40.57%20AM.png)
+![carriage-return-line-feed](https://cl.ly/273d16/Image%202019-03-17%20at%2012.41.24%20AM.png)
+
+## Modules
+![modules](https://cl.ly/3f4407/Image%202019-03-17%20at%2012.44.00%20AM.png)
+![import-module](https://cl.ly/4b366b/Image%202019-03-17%20at%2012.44.12%20AM.png)
+![import-module-2](https://cl.ly/06c18d/Image%202019-03-17%20at%2012.44.36%20AM.png)
+![import-module-3](https://cl.ly/017c46/Image%202019-03-17%20at%2012.45.05%20AM.png)
+![name-main](https://cl.ly/eb0cec/Image%202019-03-17%20at%2012.47.27%20AM.png)
 
 </details>
 
