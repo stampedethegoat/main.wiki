@@ -1123,6 +1123,49 @@ logger -i -s -t myscript "Message" (-i includes PID, -s displays on Screen)
 
 </details>
 
+<details>
+<summary>Google Cloud Platform (GCP)</summary>
+
+## Introduction
+
+![major-players](https://cl.ly/3807ee/Image%202019-03-17%20at%207.40.05%20PM.png)
+![paas-vs-iaas](https://cl.ly/7ce270/Image%202019-03-17%20at%207.41.37%20PM.png)
+
+![iaas](https://cl.ly/2bd18e/Image%202019-03-17%20at%207.42.13%20PM.png)
+![paas](https://cl.ly/f22997/Image%202019-03-17%20at%207.42.31%20PM.png)
+
+## Cloud Compute Engine
+![compute-engine](https://cl.ly/e6b537/Image%202019-03-17%20at%207.44.31%20PM.png)
+![zones-regions](https://cl.ly/1c8804/Image%202019-03-17%20at%207.44.51%20PM.png)
+![different-machine-types](https://cl.ly/f1ee6c/Image%202019-03-17%20at%207.45.25%20PM.png)
+
+## Storage Solutions
+![storage-options](https://cl.ly/9819e9/Image%202019-03-17%20at%207.48.27%20PM.png)
+![cloud-storage](https://cl.ly/eae88d/Image%202019-03-17%20at%207.48.49%20PM.png)
+![cloud-storage-2](https://cl.ly/8a47ef/Image%202019-03-17%20at%207.49.06%20PM.png)
+![cloud-sql](https://cl.ly/4de23d/Image%202019-03-17%20at%207.49.49%20PM.png)
+![bigtable](https://cl.ly/9f08f9/Image%202019-03-17%20at%207.50.27%20PM.png)
+![big-query](https://cl.ly/da559c/Image%202019-03-17%20at%207.57.44%20PM.png)
+
+## IAM and Billing
+![iam](https://cl.ly/717156/Image%202019-03-17%20at%207.53.33%20PM.png)
+![member-types](https://cl.ly/8b4f43/Image%202019-03-17%20at%207.53.55%20PM.png)
+![roles-and-permission](https://cl.ly/4f5555/Image%202019-03-17%20at%207.54.27%20PM.png)
+![resource-hierarchy](https://cl.ly/27fafe/Image%202019-03-17%20at%207.55.19%20PM.png)
+![iam-summary](https://cl.ly/ee21bd/Image%202019-03-17%20at%207.56.04%20PM.png)
+
+## Cloud Datalab
+![datalab](https://cl.ly/467a08/Image%202019-03-17%20at%208.02.18%20PM.png)
+![datalab-example](https://cl.ly/7dd4b3/Image%202019-03-17%20at%208.02.38%20PM.png)
+![data-studio](https://cl.ly/d3fb6d/Image%202019-03-17%20at%208.03.30%20PM.png)
+![data-studio-2](https://cl.ly/0d5fff/Image%202019-03-17%20at%208.03.56%20PM.png)
+![pub-sub](https://cl.ly/212173/Image%202019-03-17%20at%208.04.46%20PM.png)
+![data-flow](https://cl.ly/083ae5/Image%202019-03-17%20at%208.08.07%20PM.png)
+![cloud-data-flow-architecture](https://cl.ly/339404/Image%202019-03-17%20at%208.08.24%20PM.png)
+![gcp-stackdriver](https://cl.ly/ce3d88/Image%202019-03-17%20at%208.09.59%20PM.png)
+
+</details>
+
 ## Tools
 
 <details>
