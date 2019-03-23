@@ -81,5 +81,14 @@
 ![tips-to-avoid-lifestyle-inflation](https://cl.ly/da82de/Image%202019-03-11%20at%2010.08.55%20PM.png)
 ![stock-market](https://cl.ly/d8a24d/Image%202019-03-11%20at%2010.09.59%20PM.png)
 
+<details>
+<summary>Budgeting</summary>
+
+## Decad Budget
+* Income - Fixed Expenses - Target Savings = Cash Available
+* Write Goal of the decad
+
+## Decad Balance Sheet
+* Cash - Total Spent = Total Saved
 
 </details>
