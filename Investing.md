@@ -88,9 +88,11 @@
 
 ## Decad Budget
 * Income - Fixed Expenses - Target Savings = Cash Available
+![personal-budget](https://cl.ly/6b366a/Image%202019-03-23%20at%204.12.24%20PM.png)
 * Write Goal of the decad
 
 ## Decad Balance Sheet
 * Cash - Total Spent = Total Saved
+![balance-sheet](https://cl.ly/bbe6a7/Image%202019-03-23%20at%204.13.09%20PM.png)
 
 </details>
