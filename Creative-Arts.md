@@ -318,3 +318,10 @@
 ![more-tension](https://cl.ly/a1b5a3/Image%202019-03-13%20at%209.01.4a0%20AM.png)
 ![entering-exiting](https://cl.ly/14f160/Image%202019-03-13%20at%209.02.19%20AM.png)
 </details>
+
+## Writing
+
+<details>
+<summary>Disney Plot</summary>
+![disney-plot](https://cl.ly/147636/Image%202019-03-25%20at%2012.48.39%20AM.png)
+
