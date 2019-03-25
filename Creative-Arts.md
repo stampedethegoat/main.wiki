@@ -322,6 +322,6 @@
 ## Writing
 
 <details>
-<summary>Disney Plot</summary>
+<summary>Outlines</summary>
 ![disney-plot](https://cl.ly/147636/Image%202019-03-25%20at%2012.48.39%20AM.png)
-
+![chapter-by-chapter](https://cl.ly/4462e6/Image%202019-03-25%20at%2012.55.54%20AM.png)
