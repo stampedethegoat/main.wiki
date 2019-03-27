@@ -653,6 +653,14 @@ else
 fi
 ```
 
+``` sh
+if [ $(($age%10%5)) == 0 ]; then
+  color='\[\033[35m\]'
+else
+  color='\[\033[33m\]'
+fi
+```
+
 ## Case Statement
 
 ``` sh
