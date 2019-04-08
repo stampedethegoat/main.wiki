@@ -71,6 +71,48 @@
     * OOP - Object Oriented Programming (All about manipulating and accessing objects)
  
 </details>
+<details>
+<summary>API and Web</summary>
+
+## API 
+![api](https://cl.ly/0776cf/Image%202019-04-04%20at%2012.24.40%20AM.png)
+![api-examples](https://cl.ly/b2c0a4/Image%202019-04-04%20at%2012.28.23%20AM.png)
+![api-mashup](https://cl.ly/2df145/Image%202019-04-04%20at%2012.37.55%20AM.png)
+![web-service](https://cl.ly/d7fbcf/Image%202019-04-04%20at%2012.40.43%20AM.png)
+
+## HTTP
+![http](https://cl.ly/88ddaf/Image%202019-04-04%20at%2012.49.12%20AM.png)
+![http-start-line](https://cl.ly/0b3a60/Image%202019-04-04%20at%2012.53.05%20AM.png)
+![idempotence](https://cl.ly/ac223f/Image%202019-04-04%20at%2012.54.20%20AM.png)
+![http-start-line-2](https://cl.ly/a8e807/Image%202019-04-04%20at%2012.55.03%20AM.png)
+
+## HTTP Body
+![http-body](https://cl.ly/3acd21/Image%202019-04-04%20at%201.02.04%20AM.png)
+
+## XML and JSON
+![xml](https://cl.ly/c872eb/Image%202019-04-05%20at%202.47.03%20AM.png)
+![json](https://cl.ly/fcd22e/Image%202019-04-05%20at%202.48.06%20AM.png)
+![xml-json-example](https://cl.ly/495a75/Image%202019-04-05%20at%202.48.33%20AM.png)
+
+## SOAP and REST
+![soap](https://cl.ly/977a71/Image%202019-04-05%20at%202.51.39%20AM.png)
+![soap-2](https://cl.ly/28a3d3/Image%202019-04-05%20at%202.53.45%20AM.png)
+
+![rest](https://cl.ly/6749ce/Image%202019-04-05%20at%203.09.52%20AM.png)
+![rest-2](https://cl.ly/3e991e/Image%202019-04-05%20at%203.11.13%20AM.png)
+
+## Authentication and Authorization
+![authentication-vs-authorization](https://cl.ly/337ea3/Image%202019-04-05%20at%203.12.32%20AM.png)
+![examples](https://cl.ly/c1f5b8/Image%202019-04-05%20at%203.13.48%20AM.png)
+![definitions](https://cl.ly/1d388d/Image%202019-04-05%20at%205.24.22%20PM.png)
+
+## Example Authentication
+![basic](https://cl.ly/2127c5/Image%202019-04-05%20at%205.26.32%20PM.png)
+![digest](https://cl.ly/cfd6f2/Image%202019-04-05%20at%205.27.14%20PM.png)
+![bearer](https://cl.ly/31126f/Image%202019-04-05%20at%205.28.21%20PM.png)
+![oauth](https://cl.ly/769dc8/Image%202019-04-05%20at%205.30.07%20PM.png)
+
+</details>
 
 ## Networking
 
