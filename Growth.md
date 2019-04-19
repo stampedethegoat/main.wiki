@@ -141,6 +141,15 @@
     * Keep in mind that this is a process
 </details>
 
+<details>
+  <summary>Difficult Conversations (Acumen+)</summary>
+
+</details>
+
+<details>
+  <summary>The Art of Conversation (Acumen+)</summary>
+
+</details>
 
 ## Persuadability & Public Speaking
 <details>
@@ -189,7 +198,7 @@ Nobody is perfect. Have a commitment to constant never ending self-correction. L
 </details>
 
 <details>
-  <summary>Public Speaking (Acumen)</summary>  
+  <summary>Public Speaking (Acumen+)</summary>  
 
 ## The Key Elements of Power Public Speaking
 
@@ -292,6 +301,12 @@ Nobody is perfect. Have a commitment to constant never ending self-correction. L
 </details>
 
 ## Creativity & The Brain
+
+<details>
+  <summary>Creativity Workshop (Acumen+)</summary>
+
+</details>
+
 <details>
   <summary>Happiness Hormones</summary>  
 
@@ -910,5 +925,3 @@ Your attention should be fluid and relaxed, not rigid or fixed.
 * Go back and polish your outline
 
 </details>
-
-
