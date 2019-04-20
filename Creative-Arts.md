@@ -319,6 +319,20 @@
 ![entering-exiting](https://cl.ly/14f160/Image%202019-03-13%20at%209.02.19%20AM.png)
 </details>
 
+<details>
+<summary>Photography</summary>
+
+![perspective](https://cl.ly/c51f25/Image%202019-04-08%20at%2011.26.01%20PM.png)
+![vantage-point](https://cl.ly/dd3000/Image%202019-04-08%20at%2011.35.31%20PM.png)
+![rule-of-3rds](https://cl.ly/17810d/Image%202019-04-08%20at%2011.36.55%20PM.png)
+![dead-space](https://cl.ly/eeff73/Image%202019-04-08%20at%2011.38.38%20PM.png)
+![depth](https://cl.ly/fec697/Image%202019-04-08%20at%2011.41.16%20PM.png)
+![surrounding-light](https://cl.ly/857199/Image%202019-04-08%20at%2011.42.21%20PM.png)
+![filling-the-frame](https://cl.ly/786599/Image%202019-04-08%20at%2011.43.21%20PM.png)
+![storytelling](https://cl.ly/aefe92/Image%202019-04-08%20at%2011.46.53%20PM.png)
+</details>
+
+
 ## Writing
 
 <details>
