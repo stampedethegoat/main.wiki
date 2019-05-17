@@ -1,3 +1,65 @@
+[SalesLoft - 206637](https://cl.ly/fd830d/Image%202019-05-17%20at%203.48.12%20PM.png)
+
+```
+Hi Moshe,
+
+Thank you for your patience.
+
+It looks like there is a workaround to get the static pod IPs. You would need to create a dummy container to be able to do this.
+
+Here's an example manifest of what this would look like, note that this can be deployed on any node where the agent runs, so long as it can reach the dummy container.
+# This daemonset is a workaround for datadog's inability to "autodiscover" static pods
+# (pods created by kubelet rather than the kubernetes scheduler)
+# This affects pods that Kops defines in /etc/kubernetes/manifests, including etcd
+# See https://github.com/kubernetes/kubernetes/issues/61717
+apiVersion: extensions/v1beta1
+kind: DaemonSet
+metadata:
+  namespace: kube-system
+  name: datadog-etcd-dummy
+  labels:
+    k8s-app: datadog-etcd-dummy
+spec:
+  updateStrategy:
+    type: RollingUpdate
+  template:
+    metadata:
+      annotations:
+       ad.datadoghq.com/dummy.check_names: '["etcd"]'
+        ad.datadoghq.com/dummy.init_configs: '[{}]'
+        ad.datadoghq.com/dummy.instances: '[{}]'
+      labels:
+        k8s-app: datadog-etcd-dummy
+    spec:
+      nodeSelector:
+        node-role.kubernetes.io/master: ""
+      tolerations:
+      - effect: NoSchedule
+        key: node-role.kubernetes.io/master
+      - key: CriticalAddonsOnly
+        operator: Exists
+      containers:
+      - name: dummy
+        image: gcr.io/google_containers/etcd:2.2.1
+        command: ["/bin/sh"]
+        args:
+        - -c
+        - while :; do sleep 2073600; done
+        resources:
+          requests:
+            memory: 20Mi
+            cpu: 10m
+          limits:
+            memory: 20Mi
+            cpu: 100m
+
+Let me know if that works, I have another sample manifest that uses prometheus instead of etcd​ that I can send if needed.
+
+Best Regards,
+
+Ben‍
+```
+
 [Starbucks - 173370](https://cl.ly/5787a6/Image%202019-05-17%20at%2011.02.03%20AM.png)
 ```
 Hi Will, 
