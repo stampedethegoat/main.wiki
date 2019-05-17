@@ -21,8 +21,49 @@ Ben‍
 
 
 [PMI Contracted - 191928](https://cl.ly/930bf4/Image%202019-05-17%20at%2010.57.57%20AM.png)
+```
+Hi Jerod, 
 
-[Kenna Security - ](https://cl.ly/d58262/Image%202019-05-17%20at%2010.55.15%20AM.png)
+Thank you for your patience. I think Devon has reached out to you on a separate thread. Apologies for the delay on the reply but I just now had the time to take a look at the logs that you submitted earlier in the day. Thank you for that.
+
+I took a look at the logs that got generated and I got an error which says that user it@patreon.com​ cannot login because the org does not have SAML enabled. Yet I know for sure that you have SAML enabled based on this page. 
+https://app.datadoghq.com/saml/saml_setup
+
+On top of that, I know that you mentioned admins can access via SAML so what I will do is  submit an escalation in regards to this issue. The Engineering team will take a look at this and I will let you know when they have an update.
+
+Again, thank you for your patience.
+
+Best Regards,
+
+Ben‍
+```
+
+[Kenna Security - 2015148](https://cl.ly/4e1326/Image%202019-05-17%20at%2011.05.38%20AM.png)
+```
+Hi Tommy, 
+
+Thank you for the flare.
+
+It looks like there is a auto_conf​ which deals with Auto-discovery (or Service Discovery in agent v5)
+https://docs.datadoghq.com/agent/guide/agent-5-autodiscovery/#pagetitle
+
+Also, in the logs I see this log here which indicates that the agent is pulling information from an EC2 instance:
+https://cl.ly/de7e3ca9522b/Image%202019-02-27%20at%202.14.17%20PM.png
+
+How did he install the agent? If he installed it straight onto his host with the one-liner here, it shouldn't add any AWS integrations automatically.
+https://app.datadoghq.com/account/settings#agent/fedora
+
+One theory I have is that It looks like Service Discovery might have "picked up " EC2 instances somewhere on the integration. I am curious on how the agent might have triggered that ec2-hostname.
+
+Does 
+'ec2-hostname': 'ip-10-0-0-72.us-west-2.compute.internal'​ or 
+'public-hostname': 'ec2-54-202-133-178.us-west-2.compute.amazonaws.com'
+look familiar to your team? That's what I found in the logs that relates to AWS.
+
+Best Regards,
+
+Ben‍
+```
 
 [Citrine Informatics](https://cl.ly/d2658b/Image%202019-05-17%20at%2010.55.29%20AM.png)
 
