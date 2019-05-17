@@ -65,8 +65,6 @@ Best Regards,
 Ben‍
 ```
 
-[Citrine Informatics](https://cl.ly/d2658b/Image%202019-05-17%20at%2010.55.29%20AM.png)
-
 [Cisco - Troubleshooting a monitors issue](https://cl.ly/4ac82a/Image%202019-05-17%20at%2010.55.45%20AM.png)
 
 ```
