@@ -8,50 +8,7 @@ Thank you for your patience.
 It looks like there is a workaround to get the static pod IPs. You would need to create a dummy container to be able to do this.
 
 Here's an example manifest of what this would look like, note that this can be deployed on any node where the agent runs, so long as it can reach the dummy container.
-# This daemonset is a workaround for datadog's inability to "autodiscover" static pods
-# (pods created by kubelet rather than the kubernetes scheduler)
-# This affects pods that Kops defines in /etc/kubernetes/manifests, including etcd
-# See https://github.com/kubernetes/kubernetes/issues/61717
-apiVersion: extensions/v1beta1
-kind: DaemonSet
-metadata:
-  namespace: kube-system
-  name: datadog-etcd-dummy
-  labels:
-    k8s-app: datadog-etcd-dummy
-spec:
-  updateStrategy:
-    type: RollingUpdate
-  template:
-    metadata:
-      annotations:
-       ad.datadoghq.com/dummy.check_names: '["etcd"]'
-        ad.datadoghq.com/dummy.init_configs: '[{}]'
-        ad.datadoghq.com/dummy.instances: '[{}]'
-      labels:
-        k8s-app: datadog-etcd-dummy
-    spec:
-      nodeSelector:
-        node-role.kubernetes.io/master: ""
-      tolerations:
-      - effect: NoSchedule
-        key: node-role.kubernetes.io/master
-      - key: CriticalAddonsOnly
-        operator: Exists
-      containers:
-      - name: dummy
-        image: gcr.io/google_containers/etcd:2.2.1
-        command: ["/bin/sh"]
-        args:
-        - -c
-        - while :; do sleep 2073600; done
-        resources:
-          requests:
-            memory: 20Mi
-            cpu: 10m
-          limits:
-            memory: 20Mi
-            cpu: 100m
+https://gist.github.com/stampedethegoat/f667f3956a6286f546ec2be36f08982c
 
 Let me know if that works, I have another sample manifest that uses prometheus instead of etcd​ that I can send if needed.
 
