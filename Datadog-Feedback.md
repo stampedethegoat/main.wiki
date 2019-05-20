@@ -1,5 +1,6 @@
-[SalesLoft - 206637](https://cl.ly/fd830d/Image%202019-05-17%20at%203.48.12%20PM.png)
+[SalesLoft - 206637](https://cl.ly/a0be55/Image%202019-05-20%20at%207.52.05%20PM.png)
 
+**Sample Customer Facing Response**
 ```
 Hi Moshe,
 
@@ -17,7 +18,9 @@ Best Regards,
 Ben‍
 ```
 
-[Starbucks - 173370](https://cl.ly/5787a6/Image%202019-05-17%20at%2011.02.03%20AM.png)
+[Starbucks - 173370](https://cl.ly/d4f779/Image%202019-05-20%20at%207.50.41%20PM.png)
+
+**Sample Customer Facing Response**
 ```
 Hi Will, 
 
@@ -25,9 +28,9 @@ Thank you for your response.
 
 I'm speaking with Greg as I type this and want to make sure that centralizing his ticket here is okay.
 
-I also want to bring up #174209 that my colleague, Morsallin has responded. Have you gotten the chance to read the response and respond? 
+I also want to bring up #xxx09 that my colleague has responded. Have you gotten the chance to read the response and respond? 
 
-If so, I'll speak with Morsallin and see if centralizing the tickets to here makes sense.
+If so, I'll speak with my colleague and see if centralizing the tickets to here makes sense.
 
 However, this might wait until end of the day or on early Monday just to get everybody synced up and on the same page, since they are all different issues and I want to make sure that I understand what's going on. 
 
@@ -40,6 +43,8 @@ Ben‍
 
 
 [PMI Contracted - 191928](https://cl.ly/930bf4/Image%202019-05-17%20at%2010.57.57%20AM.png)
+
+**Sample Customer Facing Response**
 ```
 Hi Jerod, 
 
@@ -57,7 +62,9 @@ Best Regards,
 Ben‍
 ```
 
-[Kenna Security - 2015148](https://cl.ly/4e1326/Image%202019-05-17%20at%2011.05.38%20AM.png)
+[Kenna Security - 2015148](https://cl.ly/75ff55/Image%202019-05-20%20at%207.53.58%20PM.png)
+
+**Sample Customer Facing Response**
 ```
 Hi Tommy, 
 
@@ -66,18 +73,10 @@ Thank you for the flare.
 It looks like there is a auto_conf​ which deals with Auto-discovery (or Service Discovery in agent v5)
 https://docs.datadoghq.com/agent/guide/agent-5-autodiscovery/#pagetitle
 
-Also, in the logs I see this log here which indicates that the agent is pulling information from an EC2 instance:
-https://cl.ly/de7e3ca9522b/Image%202019-02-27%20at%202.14.17%20PM.png
-
 How did he install the agent? If he installed it straight onto his host with the one-liner here, it shouldn't add any AWS integrations automatically.
 https://app.datadoghq.com/account/settings#agent/fedora
 
 One theory I have is that It looks like Service Discovery might have "picked up " EC2 instances somewhere on the integration. I am curious on how the agent might have triggered that ec2-hostname.
-
-Does 
-'ec2-hostname': 'ip-10-0-0-72.us-west-2.compute.internal'​ or 
-'public-hostname': 'ec2-54-202-133-178.us-west-2.compute.amazonaws.com'
-look familiar to your team? That's what I found in the logs that relates to AWS.
 
 Best Regards,
 
@@ -86,6 +85,7 @@ Ben‍
 
 [Cisco - Troubleshooting a monitors issue](https://cl.ly/4ac82a/Image%202019-05-17%20at%2010.55.45%20AM.png)
 
+**Sample Customer Facing Response**
 ```
 Hi Jevalcke, 
 
@@ -95,17 +95,11 @@ I took a look at the original monitor and it looks like it is behaving like the 
 
 I spoke with the Monitors team and it looks like the reason why it was behaving differently was that at the time of the creation of the first monitor, the 2 hosts that it was reporting entered into an evaluation and hence showed up in the UI:
 
-https://cl.ly/9cc509/Image%202019-05-08%20at%202.14.57%20PM.png
-
 But when the monitor was cloned, it didn't receive a valid evaluation. If you took a look at all 3 monitors now, they are all behaving the same:
-
-https://app.datadoghq.com/monitors/9773474
-https://app.datadoghq.com/monitors/9775313
-https://app.datadoghq.com/monitors/9777263
 
 One of the explanations that I can think of is that because aws.vif_num​ is a sparse metric, it was not evaluated properly. Can you try and change the timeframe to 1 hour and set Do Not Require on a full window of evaluation?
 
-https://cl.ly/889170/Image%202019-05-08%20at%202.18.22%20PM.png
+https://cl.ly/60e535/Image%202019-05-20%20at%207.55.28%20PM.png
 
 Hope that helps! Let me know if you have any additional questions.
 
