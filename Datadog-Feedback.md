@@ -1,4 +1,5 @@
-[SalesLoft - 206637](https://cl.ly/a0be55/Image%202019-05-20%20at%207.52.05%20PM.png)
+#### SalesLoft
+![SalesLoft - 206637](https://cl.ly/a0be55/Image%202019-05-20%20at%207.52.05%20PM.png)
 
 **Sample Customer Facing Response**
 ```
@@ -18,7 +19,8 @@ Best Regards,
 Ben‍
 ```
 
-[Starbucks - 173370](https://cl.ly/d4f779/Image%202019-05-20%20at%207.50.41%20PM.png)
+#### Starbucks
+![Starbucks - 173370](https://cl.ly/d4f779/Image%202019-05-20%20at%207.50.41%20PM.png)
 
 **Sample Customer Facing Response**
 ```
@@ -41,8 +43,8 @@ Best Regards,
 Ben‍
 ```
 
-
-[PMI Contracted - 191928](https://cl.ly/930bf4/Image%202019-05-17%20at%2010.57.57%20AM.png)
+#### PMI Contracted
+![PMI Contracted - 191928](https://cl.ly/930bf4/Image%202019-05-17%20at%2010.57.57%20AM.png)
 
 **Sample Customer Facing Response**
 ```
@@ -62,7 +64,8 @@ Best Regards,
 Ben‍
 ```
 
-[Kenna Security - 2015148](https://cl.ly/75ff55/Image%202019-05-20%20at%207.53.58%20PM.png)
+#### Kenna Security
+![Kenna Security - 2015148](https://cl.ly/75ff55/Image%202019-05-20%20at%207.53.58%20PM.png)
 
 **Sample Customer Facing Response**
 ```
@@ -83,7 +86,8 @@ Best Regards,
 Ben‍
 ```
 
-[Cisco - Troubleshooting a monitors issue](https://cl.ly/4ac82a/Image%202019-05-17%20at%2010.55.45%20AM.png)
+#### Cisco
+![Cisco - Troubleshooting a monitors issue](https://cl.ly/4ac82a/Image%202019-05-17%20at%2010.55.45%20AM.png)
 
 **Sample Customer Facing Response**
 ```
